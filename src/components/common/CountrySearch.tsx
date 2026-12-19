@@ -1,4 +1,4 @@
-import { useId, useLayoutEffect, useRef, useState } from 'react'
+import { useId, useLayoutEffect, useRef, useState, type RefObject } from 'react'
 import { ChevronDown, Search, X } from 'lucide-react'
 import { byCode } from '../../algorithms/graph'
 import { searchCountries } from '../../utils/search'
@@ -6,6 +6,7 @@ import type { Code } from '../../types'
 import { CountryName, Flag } from './Country'
 
 interface Props {
+  inputRef?: RefObject<HTMLInputElement | null>
   label: string
   value?: Code
   onSelect: (code: Code) => void
@@ -17,6 +18,7 @@ interface Props {
 }
 
 export function CountrySearch({
+  inputRef,
   label,
   value,
   onSelect,
@@ -30,10 +32,11 @@ export function CountrySearch({
   const [open, setOpen] = useState(false)
   const [text, setText] = useState('')
   const [index, setIndex] = useState(0)
-  const input = useRef<HTMLInputElement>(null)
+  const localInput = useRef<HTMLInputElement>(null)
+  const input = inputRef ?? localInput
   useLayoutEffect(() => {
     if (turn !== undefined) input.current?.focus({ preventScroll: true })
-  }, [turn])
+  }, [input, turn])
   const results = searchCountries(text)
   const visible = open && (!requireQuery || !!text.trim())
   function close() {

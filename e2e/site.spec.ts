@@ -163,7 +163,11 @@ test('accepts a valid detour and compares both routes on the map', async ({ page
 test('explore solves, swaps, builds, rejects sea travel and resets', async ({ page }) => {
   await page.goto('/#/explore')
   await choose(page, 'Portugal', 'Start country')
-  await choose(page, 'Germany', 'Destination country')
+  const destination = page.getByRole('combobox', { name: 'Destination country' })
+  await expect(destination).toBeFocused()
+  await page.keyboard.type('Germany')
+  await page.keyboard.press('Enter')
+  await expect(destination).toHaveValue('Germany')
   await page.getByText('Find Shortest Path').click()
   await expect(page.locator('.timeline li')).toHaveCount(4)
   await expect(page.locator('.counts dd')).toHaveText(['4', '2', '3'])

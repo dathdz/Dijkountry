@@ -1,4 +1,4 @@
-import { useReducer, type ComponentType } from 'react'
+import { useReducer, useRef, type ComponentType } from 'react'
 import { ArrowDownUp, Footprints, PencilLine, RotateCcw, Route as RouteIcon, Undo2 } from 'lucide-react'
 import { shortestPath } from '../algorithms/bfs'
 import { byCode } from '../algorithms/graph'
@@ -10,6 +10,7 @@ import type { MapProps } from '../types/map'
 
 export function Explore({ MapView }: { MapView: ComponentType<MapProps> }) {
   const [state, dispatch] = useReducer(explore, empty)
+  const destinationInput = useRef<HTMLInputElement>(null)
   const { start, destination, mode, route, error, target } = state
   const building = mode === 'build'
   const complete = mode === 'done'
@@ -111,10 +112,14 @@ export function Explore({ MapView }: { MapView: ComponentType<MapProps> }) {
                   <div key={endpoint} className={'field-' + endpoint}>
                     <CountrySearch
                       label={endpoint === 'start' ? 'Start country' : 'Destination country'}
+                      inputRef={endpoint === 'destination' ? destinationInput : undefined}
                       value={state[endpoint]}
                       onFocus={() => dispatch({ type: 'focus', endpoint })}
                       onClear={() => dispatch({ type: 'select', endpoint })}
-                      onSelect={(code) => dispatch({ type: 'select', endpoint, code })}
+                      onSelect={(code) => {
+                        dispatch({ type: 'select', endpoint, code })
+                        if (endpoint === 'start') destinationInput.current?.focus()
+                      }}
                     />
                   </div>
                 ))}
