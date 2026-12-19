@@ -170,7 +170,13 @@ These tests cover both difficulty modes, automatic and custom exploration, keybo
 
 The [Dijkountry production site](https://dijkountry.vercel.app) is connected to `dathdz/Dijkountry` through the Vercel GitHub App. The production branch is `main`. Keep the app's access to this private repository enabled.
 
-Push or merge into `main` to publish. Vercel uses Node.js 24 and runs `npm ci` followed by `npm run build`. It serves `dist/` after the build succeeds. [The Vercel configuration](vercel.json) defines the build and skips automatic deployments on other branches. Compare the SHA on the [Deployments page](https://vercel.com/ledat69dz-9308s-projects/dijkountry/deployments) with `git rev-parse origin/main` after fetching to confirm which revision is live.
+Push or merge into `main` to publish. Vercel uses Node.js 24 and installs dependencies with `npm ci`. [The Vercel configuration](vercel.json) then runs these checks in order.
+
+1. `npm run lint` checks the code with ESLint.
+2. `npm test` runs the Vitest suite. Playwright browser tests remain a separate local check.
+3. `npm run build` checks TypeScript and builds the production site with Vite.
+
+Any nonzero exit stops the sequence. The previous production site stays live until all three steps pass and Vercel publishes `dist/`. Other branches skip automatic deployments. Compare the SHA on the [Deployments page](https://vercel.com/ledat69dz-9308s-projects/dijkountry/deployments) with `git rev-parse origin/main` after fetching to confirm which revision is live.
 
 ### Local preview and other static hosts
 
