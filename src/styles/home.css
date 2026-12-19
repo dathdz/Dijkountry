@@ -1,0 +1,360 @@
+.hero-backdrop {
+  position: relative;
+  overflow: hidden;
+}
+.contours {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  inset: 0;
+  fill: none;
+  stroke: #7ca994;
+  stroke-width: 1;
+  opacity: 0.16;
+  mask-image: linear-gradient(180deg, #000 0%, #000 82%, transparent 100%);
+  pointer-events: none;
+}
+.hero {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: clamp(500px, 42.3vw, 604px);
+  padding: 24px 0 32px;
+}
+.hero-copy {
+  position: relative;
+  width: 55%;
+  flex-shrink: 0;
+  z-index: 1;
+}
+.hero h1 {
+  font-size: clamp(54px, 5.25vw, 75px);
+  font-weight: 800;
+  line-height: 1.12;
+  letter-spacing: -0.053em;
+  word-spacing: 0.02em;
+}
+.hero h1 span {
+  display: inline-block;
+  position: relative;
+  color: var(--green);
+}
+.hero h1 span svg {
+  position: absolute;
+  width: 104%;
+  height: 0.29em;
+  left: 0;
+  bottom: -0.2em;
+}
+.hero-copy > p {
+  font-size: clamp(18px, 1.55vw, 22px);
+  line-height: 1.55;
+  max-width: 22em;
+  letter-spacing: -0.015em;
+  margin: 32px 0 33px;
+}
+.hero-actions {
+  display: flex;
+  gap: 16px;
+}
+.hero .btn {
+  font-size: 1.085rem;
+  min-height: 58px;
+  border-radius: 13px;
+  padding-inline: 28px;
+  gap: 11px;
+}
+.hero .primary {
+  min-width: 173px;
+  box-shadow: 0 4px 8px #077c521a;
+}
+.hero .outline {
+  border-color: #b6cfc4;
+  color: var(--ink);
+  padding-inline: 24px;
+}
+.hero .outline svg {
+  color: var(--green);
+}
+.hero .btn:hover {
+  transform: translateY(-2px);
+}
+.hero-art {
+  width: 52.4%;
+  flex-shrink: 0;
+  margin-left: -6%;
+  display: flex;
+  justify-content: center;
+}
+.globe {
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+.paper-plane {
+  animation: drift 5s ease-in-out infinite;
+}
+@keyframes drift {
+  50% {
+    transform: translateY(-5px);
+  }
+}
+.modes {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+.mode {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  min-height: 178px;
+  padding: 22px 30px 22px 22px;
+  border-radius: 24px;
+  border: 1px solid;
+  transition:
+    transform 0.23s,
+    border-color 0.23s;
+}
+.mode.play {
+  background: #edf9f2;
+  border-color: #cce9d7;
+  --accent: #078459;
+}
+.mode.explore {
+  background: #eef6ff;
+  border-color: #d0e3f5;
+  --accent: #256fc9;
+}
+[data-theme='dark'] .mode.play {
+  background: #19372e;
+  border-color: #264c40;
+  --accent: #4cd89d;
+}
+[data-theme='dark'] .mode.explore {
+  background: #1a3043;
+  border-color: #29475e;
+  --accent: #83beff;
+}
+.mode > svg {
+  width: 26%;
+  max-width: 136px;
+}
+.mode h2 {
+  font-size: 1.78rem;
+  letter-spacing: -0.045em;
+  margin-bottom: 9px;
+}
+.mode p {
+  font-size: 1.0625rem;
+  letter-spacing: -0.01em;
+  line-height: 1.5;
+  max-width: 17.8em;
+}
+.mode > span {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  margin-left: auto;
+  background: var(--card);
+  color: var(--accent);
+  border: 1px solid color-mix(in srgb, var(--accent) 17%, transparent);
+  transition: transform 0.2s;
+}
+.mode:hover {
+  border-color: var(--accent);
+  transform: translateY(-3px);
+}
+.mode:hover > span {
+  transform: translateX(3px);
+}
+.example {
+  text-align: center;
+  padding: 70px 0 80px;
+}
+.example h2 {
+  font-size: 2rem;
+}
+.example-route {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
+  margin: 30px 0 18px;
+  color: var(--green);
+}
+.example-route .country-name {
+  padding: 14px 22px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  font-size: 1.125rem;
+  color: var(--ink);
+  box-shadow: var(--shadow);
+}
+.example p {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+.example b {
+  padding: 0 8px;
+}
+@media (max-width: 1150px) {
+  .hero .btn {
+    padding-inline: 19px;
+    font-size: 1rem;
+    min-height: 54px;
+  }
+  .hero .primary {
+    min-width: 150px;
+  }
+  .mode {
+    padding: 18px;
+    gap: 16px;
+    min-height: 150px;
+  }
+  .mode h2 {
+    font-size: 1.6rem;
+  }
+  .mode p {
+    font-size: 1rem;
+  }
+  .mode > span {
+    width: 40px;
+    height: 40px;
+  }
+}
+@media (max-width: 1000px) {
+  .hero {
+    min-height: 440px;
+  }
+  .hero h1 {
+    font-size: 5.55vw;
+  }
+  .hero-copy > p {
+    font-size: 1.85vw;
+    margin: 24px 0 25px;
+  }
+  .hero-actions {
+    gap: 10px;
+  }
+  .hero .btn {
+    font-size: 0.925rem;
+    padding-inline: 15px;
+    min-height: 50px;
+  }
+  .hero .primary {
+    min-width: 122px;
+  }
+  .modes {
+    gap: 16px;
+  }
+  .mode {
+    gap: 12px;
+    padding: 16px 15px 16px 10px;
+  }
+  .mode p {
+    font-size: 0.92rem;
+  }
+  .mode h2 {
+    font-size: 1.42rem;
+    margin-bottom: 5px;
+  }
+  .mode > span {
+    width: 34px;
+    height: 34px;
+  }
+  .example {
+    padding: 54px 0;
+  }
+}
+@media (max-width: 760px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 46px 0 18px;
+    gap: 20px;
+  }
+  .hero-copy {
+    width: 100%;
+  }
+  .hero h1 {
+    font-size: clamp(35px, 10.25vw, 57px);
+  }
+  .hero-copy > p {
+    font-size: clamp(16px, 3.95vw, 19px);
+    max-width: 21em;
+    margin: 24px auto;
+  }
+  .hero-actions {
+    justify-content: center;
+  }
+  .hero .btn {
+    font-size: clamp(0.8rem, 3.7vw, 1rem);
+    min-height: 49px;
+    padding-inline: clamp(10px, 3.8vw, 23px);
+    gap: 8px;
+  }
+  .hero .primary {
+    min-width: 0;
+  }
+  .hero .btn svg {
+    width: 1.25em;
+  }
+  .hero-art {
+    width: min(100%, 428px);
+    margin: 0;
+  }
+  .modes {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+  .mode {
+    min-height: 127px;
+    border-radius: 18px;
+  }
+  .mode p {
+    font-size: 0.915rem;
+  }
+  .example h2 {
+    font-size: 1.65rem;
+  }
+  .example-route {
+    gap: 8px;
+    margin: 22px 0 16px;
+  }
+  .example-route .country-name {
+    flex-direction: column;
+    font-size: 0.9rem;
+    padding: 11px;
+    min-width: 23%;
+    gap: 9px;
+  }
+  .example-route .flag {
+    width: 2em;
+    height: 1.5em;
+  }
+  .example-route svg {
+    width: 17px;
+  }
+  .example p {
+    font-size: 0.86rem;
+  }
+  .example b {
+    padding: 0 3px;
+  }
+}
+@media (max-width: 370px) {
+  .mode > span {
+    display: none;
+  }
+  .hero .btn {
+    padding-inline: 9px;
+  }
+  .example-route {
+    gap: 4px;
+  }
+}

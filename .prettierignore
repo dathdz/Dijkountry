@@ -1,0 +1,4 @@
+src/data/countries.json
+public/
+dist/
+coverage/

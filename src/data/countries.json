@@ -1,0 +1,4400 @@
+[
+  {
+    "code": "AFG",
+    "name": "Afghanistan",
+    "iso2": "AF",
+    "flag": "🇦🇫",
+    "continent": "Asia",
+    "aliases": [
+      "Islamic Republic of Afghanistan",
+      "AF",
+      "Afġānistān",
+      "افغانستان",
+      "Owganystan"
+    ],
+    "neighbors": [
+      "CHN",
+      "IRN",
+      "PAK",
+      "TJK",
+      "TKM",
+      "UZB"
+    ],
+    "center": [
+      65,
+      33
+    ]
+  },
+  {
+    "code": "ALB",
+    "name": "Albania",
+    "iso2": "AL",
+    "flag": "🇦🇱",
+    "continent": "Europe",
+    "aliases": [
+      "Republic of Albania",
+      "AL",
+      "Shqipëri",
+      "Shqipëria",
+      "Shqipnia"
+    ],
+    "neighbors": [
+      "GRC",
+      "MKD",
+      "MNE",
+      "XKX"
+    ],
+    "center": [
+      20,
+      41
+    ]
+  },
+  {
+    "code": "DZA",
+    "name": "Algeria",
+    "iso2": "DZ",
+    "flag": "🇩🇿",
+    "continent": "Africa",
+    "aliases": [
+      "People's Democratic Republic of Algeria",
+      "DZ",
+      "Dzayer",
+      "Algérie",
+      "الجزائر"
+    ],
+    "neighbors": [
+      "LBY",
+      "MAR",
+      "MLI",
+      "MRT",
+      "NER",
+      "TUN"
+    ],
+    "center": [
+      3,
+      28
+    ]
+  },
+  {
+    "code": "AND",
+    "name": "Andorra",
+    "iso2": "AD",
+    "flag": "🇦🇩",
+    "continent": "Europe",
+    "aliases": [
+      "Principality of Andorra",
+      "AD",
+      "Principat d'Andorra"
+    ],
+    "neighbors": [
+      "ESP",
+      "FRA"
+    ],
+    "center": [
+      1.5,
+      42.5
+    ]
+  },
+  {
+    "code": "AGO",
+    "name": "Angola",
+    "iso2": "AO",
+    "flag": "🇦🇴",
+    "continent": "Africa",
+    "aliases": [
+      "Republic of Angola",
+      "AO",
+      "República de Angola",
+      "ʁɛpublika de an'ɡɔla"
+    ],
+    "neighbors": [
+      "COD",
+      "COG",
+      "NAM",
+      "ZMB"
+    ],
+    "center": [
+      18.5,
+      -12.5
+    ]
+  },
+  {
+    "code": "ATG",
+    "name": "Antigua and Barbuda",
+    "iso2": "AG",
+    "flag": "🇦🇬",
+    "continent": "North America",
+    "aliases": [
+      "AG"
+    ],
+    "neighbors": [],
+    "center": [
+      -61.8,
+      17.05
+    ]
+  },
+  {
+    "code": "ARG",
+    "name": "Argentina",
+    "iso2": "AR",
+    "flag": "🇦🇷",
+    "continent": "South America",
+    "aliases": [
+      "Argentine Republic",
+      "AR",
+      "República Argentina"
+    ],
+    "neighbors": [
+      "BOL",
+      "BRA",
+      "CHL",
+      "PRY",
+      "URY"
+    ],
+    "center": [
+      -64,
+      -34
+    ]
+  },
+  {
+    "code": "ARM",
+    "name": "Armenia",
+    "iso2": "AM",
+    "flag": "🇦🇲",
+    "continent": "Asia",
+    "aliases": [
+      "Republic of Armenia",
+      "AM",
+      "Hayastan",
+      "Հայաստանի Հանրապետություն",
+      "Հայաստան"
+    ],
+    "neighbors": [
+      "AZE",
+      "GEO",
+      "IRN",
+      "TUR"
+    ],
+    "center": [
+      45,
+      40
+    ]
+  },
+  {
+    "code": "AUS",
+    "name": "Australia",
+    "iso2": "AU",
+    "flag": "🇦🇺",
+    "continent": "Oceania",
+    "aliases": [
+      "Commonwealth of Australia",
+      "AU"
+    ],
+    "neighbors": [],
+    "center": [
+      133,
+      -27
+    ]
+  },
+  {
+    "code": "AUT",
+    "name": "Austria",
+    "iso2": "AT",
+    "flag": "🇦🇹",
+    "continent": "Europe",
+    "aliases": [
+      "Republic of Austria",
+      "AT",
+      "Osterreich",
+      "Oesterreich",
+      "Österreich"
+    ],
+    "neighbors": [
+      "CHE",
+      "CZE",
+      "DEU",
+      "HUN",
+      "ITA",
+      "LIE",
+      "SVK",
+      "SVN"
+    ],
+    "center": [
+      13.33333,
+      47.33333
+    ]
+  },
+  {
+    "code": "AZE",
+    "name": "Azerbaijan",
+    "iso2": "AZ",
+    "flag": "🇦🇿",
+    "continent": "Asia",
+    "aliases": [
+      "Republic of Azerbaijan",
+      "AZ",
+      "Azərbaycan Respublikası",
+      "Azərbaycan",
+      "Азербайджан"
+    ],
+    "neighbors": [
+      "ARM",
+      "GEO",
+      "IRN",
+      "RUS",
+      "TUR"
+    ],
+    "center": [
+      47.5,
+      40.5
+    ]
+  },
+  {
+    "code": "BHS",
+    "name": "Bahamas",
+    "iso2": "BS",
+    "flag": "🇧🇸",
+    "continent": "North America",
+    "aliases": [
+      "Commonwealth of the Bahamas",
+      "BS"
+    ],
+    "neighbors": [],
+    "center": [
+      -78.03756,
+      24.70095
+    ]
+  },
+  {
+    "code": "BHR",
+    "name": "Bahrain",
+    "iso2": "BH",
+    "flag": "🇧🇭",
+    "continent": "Asia",
+    "aliases": [
+      "Kingdom of Bahrain",
+      "BH",
+      "Mamlakat al-Baḥrayn",
+      "البحرين"
+    ],
+    "neighbors": [],
+    "center": [
+      50.55,
+      26
+    ]
+  },
+  {
+    "code": "BGD",
+    "name": "Bangladesh",
+    "iso2": "BD",
+    "flag": "🇧🇩",
+    "continent": "Asia",
+    "aliases": [
+      "People's Republic of Bangladesh",
+      "BD",
+      "Gônôprôjatôntri Bangladesh",
+      "বাংলাদেশ"
+    ],
+    "neighbors": [
+      "IND",
+      "MMR"
+    ],
+    "center": [
+      90,
+      24
+    ]
+  },
+  {
+    "code": "BRB",
+    "name": "Barbados",
+    "iso2": "BB",
+    "flag": "🇧🇧",
+    "continent": "North America",
+    "aliases": [
+      "BB"
+    ],
+    "neighbors": [],
+    "center": [
+      -59.53333,
+      13.16667
+    ]
+  },
+  {
+    "code": "BLR",
+    "name": "Belarus",
+    "iso2": "BY",
+    "flag": "🇧🇾",
+    "continent": "Europe",
+    "aliases": [
+      "Republic of Belarus",
+      "BY",
+      "Bielaruś",
+      "Белоруссия",
+      "Республика Белоруссия",
+      "Белару́сь",
+      "Беларусь"
+    ],
+    "neighbors": [
+      "LTU",
+      "LVA",
+      "POL",
+      "RUS",
+      "UKR"
+    ],
+    "center": [
+      28,
+      53
+    ]
+  },
+  {
+    "code": "BEL",
+    "name": "Belgium",
+    "iso2": "BE",
+    "flag": "🇧🇪",
+    "continent": "Europe",
+    "aliases": [
+      "Kingdom of Belgium",
+      "BE",
+      "België",
+      "Belgie",
+      "Belgien",
+      "Belgique",
+      "Koninkrijk België",
+      "Royaume de Belgique",
+      "Königreich Belgien"
+    ],
+    "neighbors": [
+      "DEU",
+      "FRA",
+      "LUX",
+      "NLD"
+    ],
+    "center": [
+      4,
+      50.83333
+    ]
+  },
+  {
+    "code": "BLZ",
+    "name": "Belize",
+    "iso2": "BZ",
+    "flag": "🇧🇿",
+    "continent": "North America",
+    "aliases": [
+      "BZ",
+      "Belice"
+    ],
+    "neighbors": [
+      "GTM",
+      "MEX"
+    ],
+    "center": [
+      -88.75,
+      17.25
+    ]
+  },
+  {
+    "code": "BEN",
+    "name": "Benin",
+    "iso2": "BJ",
+    "flag": "🇧🇯",
+    "continent": "Africa",
+    "aliases": [
+      "Republic of Benin",
+      "BJ",
+      "République du Bénin",
+      "Bénin"
+    ],
+    "neighbors": [
+      "BFA",
+      "NER",
+      "NGA",
+      "TGO"
+    ],
+    "center": [
+      2.25,
+      9.5
+    ]
+  },
+  {
+    "code": "BTN",
+    "name": "Bhutan",
+    "iso2": "BT",
+    "flag": "🇧🇹",
+    "continent": "Asia",
+    "aliases": [
+      "Kingdom of Bhutan",
+      "BT",
+      "འབྲུག་ཡུལ་"
+    ],
+    "neighbors": [
+      "CHN",
+      "IND"
+    ],
+    "center": [
+      90.5,
+      27.5
+    ]
+  },
+  {
+    "code": "BOL",
+    "name": "Bolivia",
+    "iso2": "BO",
+    "flag": "🇧🇴",
+    "continent": "South America",
+    "aliases": [
+      "Plurinational State of Bolivia",
+      "BO",
+      "Buliwya",
+      "Wuliwya",
+      "Bolivia, Plurinational State of",
+      "Estado Plurinacional de Bolivia",
+      "Buliwya Mamallaqta",
+      "Wuliwya Suyu",
+      "Tetã Volívia",
+      "Volívia"
+    ],
+    "neighbors": [
+      "ARG",
+      "BRA",
+      "CHL",
+      "PER",
+      "PRY"
+    ],
+    "center": [
+      -65,
+      -17
+    ]
+  },
+  {
+    "code": "BIH",
+    "name": "Bosnia and Herzegovina",
+    "iso2": "BA",
+    "flag": "🇧🇦",
+    "continent": "Europe",
+    "aliases": [
+      "BA",
+      "Bosnia-Herzegovina",
+      "Босна и Херцеговина",
+      "Bosna i Hercegovina",
+      "Боснa и Херцеговина"
+    ],
+    "neighbors": [
+      "HRV",
+      "MNE",
+      "SRB"
+    ],
+    "center": [
+      18,
+      44
+    ]
+  },
+  {
+    "code": "BWA",
+    "name": "Botswana",
+    "iso2": "BW",
+    "flag": "🇧🇼",
+    "continent": "Africa",
+    "aliases": [
+      "Republic of Botswana",
+      "BW",
+      "Lefatshe la Botswana"
+    ],
+    "neighbors": [
+      "NAM",
+      "ZAF",
+      "ZMB",
+      "ZWE"
+    ],
+    "center": [
+      24,
+      -22
+    ]
+  },
+  {
+    "code": "BRA",
+    "name": "Brazil",
+    "iso2": "BR",
+    "flag": "🇧🇷",
+    "continent": "South America",
+    "aliases": [
+      "Federative Republic of Brazil",
+      "BR",
+      "Brasil",
+      "República Federativa do Brasil"
+    ],
+    "neighbors": [
+      "ARG",
+      "BOL",
+      "COL",
+      "GUY",
+      "PER",
+      "PRY",
+      "SUR",
+      "URY",
+      "VEN"
+    ],
+    "center": [
+      -55,
+      -10
+    ]
+  },
+  {
+    "code": "BRN",
+    "name": "Brunei",
+    "iso2": "BN",
+    "flag": "🇧🇳",
+    "continent": "Asia",
+    "aliases": [
+      "Nation of Brunei, Abode of Peace",
+      "BN",
+      "Brunei Darussalam",
+      "Nation of Brunei",
+      "the Abode of Peace",
+      "Negara Brunei Darussalam"
+    ],
+    "neighbors": [
+      "MYS"
+    ],
+    "center": [
+      114.66667,
+      4.5
+    ]
+  },
+  {
+    "code": "BGR",
+    "name": "Bulgaria",
+    "iso2": "BG",
+    "flag": "🇧🇬",
+    "continent": "Europe",
+    "aliases": [
+      "Republic of Bulgaria",
+      "BG",
+      "Република България",
+      "България"
+    ],
+    "neighbors": [
+      "GRC",
+      "MKD",
+      "ROU",
+      "SRB",
+      "TUR"
+    ],
+    "center": [
+      25,
+      43
+    ]
+  },
+  {
+    "code": "BFA",
+    "name": "Burkina Faso",
+    "iso2": "BF",
+    "flag": "🇧🇫",
+    "continent": "Africa",
+    "aliases": [
+      "BF"
+    ],
+    "neighbors": [
+      "BEN",
+      "CIV",
+      "GHA",
+      "MLI",
+      "NER",
+      "TGO"
+    ],
+    "center": [
+      -2,
+      13
+    ]
+  },
+  {
+    "code": "BDI",
+    "name": "Burundi",
+    "iso2": "BI",
+    "flag": "🇧🇮",
+    "continent": "Africa",
+    "aliases": [
+      "Republic of Burundi",
+      "BI",
+      "Republika y'Uburundi",
+      "République du Burundi",
+      "Uburundi"
+    ],
+    "neighbors": [
+      "COD",
+      "RWA",
+      "TZA"
+    ],
+    "center": [
+      30,
+      -3.5
+    ]
+  },
+  {
+    "code": "KHM",
+    "name": "Cambodia",
+    "iso2": "KH",
+    "flag": "🇰🇭",
+    "continent": "Asia",
+    "aliases": [
+      "Kingdom of Cambodia",
+      "KH",
+      "Kâmpŭchéa"
+    ],
+    "neighbors": [
+      "LAO",
+      "THA",
+      "VNM"
+    ],
+    "center": [
+      105,
+      13
+    ]
+  },
+  {
+    "code": "CMR",
+    "name": "Cameroon",
+    "iso2": "CM",
+    "flag": "🇨🇲",
+    "continent": "Africa",
+    "aliases": [
+      "Republic of Cameroon",
+      "CM",
+      "République du Cameroun",
+      "Cameroun"
+    ],
+    "neighbors": [
+      "CAF",
+      "COG",
+      "GAB",
+      "GNQ",
+      "NGA",
+      "TCD"
+    ],
+    "center": [
+      12,
+      6
+    ]
+  },
+  {
+    "code": "CAN",
+    "name": "Canada",
+    "iso2": "CA",
+    "flag": "🇨🇦",
+    "continent": "North America",
+    "aliases": [
+      "CA"
+    ],
+    "neighbors": [
+      "USA"
+    ],
+    "center": [
+      -95,
+      60
+    ]
+  },
+  {
+    "code": "CPV",
+    "name": "Cape Verde",
+    "iso2": "CV",
+    "flag": "🇨🇻",
+    "continent": "Africa",
+    "aliases": [
+      "Republic of Cabo Verde",
+      "CV",
+      "República de Cabo Verde",
+      "Cabo Verde"
+    ],
+    "neighbors": [],
+    "center": [
+      -23.63736,
+      15.08292
+    ]
+  },
+  {
+    "code": "CAF",
+    "name": "Central African Republic",
+    "iso2": "CF",
+    "flag": "🇨🇫",
+    "continent": "Africa",
+    "aliases": [
+      "CF",
+      "République centrafricaine",
+      "Bêafrîka"
+    ],
+    "neighbors": [
+      "CMR",
+      "COD",
+      "COG",
+      "SDN",
+      "SSD",
+      "TCD"
+    ],
+    "center": [
+      21,
+      7
+    ]
+  },
+  {
+    "code": "TCD",
+    "name": "Chad",
+    "iso2": "TD",
+    "flag": "🇹🇩",
+    "continent": "Africa",
+    "aliases": [
+      "Republic of Chad",
+      "TD",
+      "Tchad",
+      "République du Tchad",
+      "تشاد"
+    ],
+    "neighbors": [
+      "CAF",
+      "CMR",
+      "LBY",
+      "NER",
+      "NGA",
+      "SDN"
+    ],
+    "center": [
+      19,
+      15
+    ]
+  },
+  {
+    "code": "CHL",
+    "name": "Chile",
+    "iso2": "CL",
+    "flag": "🇨🇱",
+    "continent": "South America",
+    "aliases": [
+      "Republic of Chile",
+      "CL",
+      "República de Chile"
+    ],
+    "neighbors": [
+      "ARG",
+      "BOL",
+      "PER"
+    ],
+    "center": [
+      -71,
+      -30
+    ]
+  },
+  {
+    "code": "CHN",
+    "name": "China",
+    "iso2": "CN",
+    "flag": "🇨🇳",
+    "continent": "Asia",
+    "aliases": [
+      "People's Republic of China",
+      "CN",
+      "Zhōngguó",
+      "Zhongguo",
+      "Zhonghua",
+      "中华人民共和国",
+      "Zhōnghuá Rénmín Gònghéguó",
+      "中国",
+      "PRC"
+    ],
+    "neighbors": [
+      "AFG",
+      "BTN",
+      "IND",
+      "KAZ",
+      "KGZ",
+      "LAO",
+      "MMR",
+      "MNG",
+      "NPL",
+      "PAK",
+      "PRK",
+      "RUS",
+      "TJK",
+      "VNM"
+    ],
+    "center": [
+      105,
+      35
+    ]
+  },
+  {
+    "code": "COL",
+    "name": "Colombia",
+    "iso2": "CO",
+    "flag": "🇨🇴",
+    "continent": "South America",
+    "aliases": [
+      "Republic of Colombia",
+      "CO",
+      "República de Colombia"
+    ],
+    "neighbors": [
+      "BRA",
+      "ECU",
+      "PAN",
+      "PER",
+      "VEN"
+    ],
+    "center": [
+      -72,
+      4
+    ]
+  },
+  {
+    "code": "COM",
+    "name": "Comoros",
+    "iso2": "KM",
+    "flag": "🇰🇲",
+    "continent": "Africa",
+    "aliases": [
+      "Union of the Comoros",
+      "KM",
+      "Union des Comores",
+      "Udzima wa Komori",
+      "al-Ittiḥād al-Qumurī",
+      "جزر القمر",
+      "Comores",
+      "Komori"
+    ],
+    "neighbors": [],
+    "center": [
+      43.33904,
+      -11.65412
+    ]
+  },
+  {
+    "code": "CRI",
+    "name": "Costa Rica",
+    "iso2": "CR",
+    "flag": "🇨🇷",
+    "continent": "North America",
+    "aliases": [
+      "Republic of Costa Rica",
+      "CR",
+      "República de Costa Rica"
+    ],
+    "neighbors": [
+      "NIC",
+      "PAN"
+    ],
+    "center": [
+      -84,
+      10
+    ]
+  },
+  {
+    "code": "HRV",
+    "name": "Croatia",
+    "iso2": "HR",
+    "flag": "🇭🇷",
+    "continent": "Europe",
+    "aliases": [
+      "Republic of Croatia",
+      "HR",
+      "Hrvatska",
+      "Republika Hrvatska"
+    ],
+    "neighbors": [
+      "BIH",
+      "HUN",
+      "MNE",
+      "SRB",
+      "SVN"
+    ],
+    "center": [
+      15.5,
+      45.16667
+    ]
+  },
+  {
+    "code": "CUB",
+    "name": "Cuba",
+    "iso2": "CU",
+    "flag": "🇨🇺",
+    "continent": "North America",
+    "aliases": [
+      "Republic of Cuba",
+      "CU",
+      "República de Cuba"
+    ],
+    "neighbors": [],
+    "center": [
+      -78.91365,
+      21.62887
+    ]
+  },
+  {
+    "code": "CYP",
+    "name": "Cyprus",
+    "iso2": "CY",
+    "flag": "🇨🇾",
+    "continent": "Europe",
+    "aliases": [
+      "Republic of Cyprus",
+      "CY",
+      "Kýpros",
+      "Kıbrıs",
+      "Κυπριακή Δημοκρατία",
+      "Kıbrıs Cumhuriyeti",
+      "Κύπρος"
+    ],
+    "neighbors": [],
+    "center": [
+      33,
+      35
+    ]
+  },
+  {
+    "code": "CZE",
+    "name": "Czechia",
+    "iso2": "CZ",
+    "flag": "🇨🇿",
+    "continent": "Europe",
+    "aliases": [
+      "Czech Republic",
+      "CZ",
+      "Česká republika",
+      "Česko"
+    ],
+    "neighbors": [
+      "AUT",
+      "DEU",
+      "POL",
+      "SVK"
+    ],
+    "center": [
+      15.5,
+      49.75
+    ]
+  },
+  {
+    "code": "DNK",
+    "name": "Denmark",
+    "iso2": "DK",
+    "flag": "🇩🇰",
+    "continent": "Europe",
+    "aliases": [
+      "Kingdom of Denmark",
+      "DK",
+      "Danmark",
+      "Kongeriget Danmark"
+    ],
+    "neighbors": [
+      "DEU"
+    ],
+    "center": [
+      10,
+      56
+    ]
+  },
+  {
+    "code": "DJI",
+    "name": "Djibouti",
+    "iso2": "DJ",
+    "flag": "🇩🇯",
+    "continent": "Africa",
+    "aliases": [
+      "Republic of Djibouti",
+      "DJ",
+      "Jabuuti",
+      "Gabuuti",
+      "République de Djibouti",
+      "Gabuutih Ummuuno",
+      "Jamhuuriyadda Jabuuti",
+      "جيبوتي"
+    ],
+    "neighbors": [
+      "ERI",
+      "ETH",
+      "SOM"
+    ],
+    "center": [
+      43,
+      11.5
+    ]
+  },
+  {
+    "code": "DMA",
+    "name": "Dominica",
+    "iso2": "DM",
+    "flag": "🇩🇲",
+    "continent": "North America",
+    "aliases": [
+      "Commonwealth of Dominica",
+      "DM",
+      "Dominique",
+      "Wai‘tu kubuli"
+    ],
+    "neighbors": [],
+    "center": [
+      -61.33333,
+      15.41667
+    ]
+  },
+  {
+    "code": "DOM",
+    "name": "Dominican Republic",
+    "iso2": "DO",
+    "flag": "🇩🇴",
+    "continent": "North America",
+    "aliases": [
+      "DO",
+      "República Dominicana"
+    ],
+    "neighbors": [
+      "HTI"
+    ],
+    "center": [
+      -70.66667,
+      19
+    ]
+  },
+  {
+    "code": "COD",
+    "name": "DR Congo",
+    "iso2": "CD",
+    "flag": "🇨🇩",
+    "continent": "Africa",
+    "aliases": [
+      "Democratic Republic of the Congo",
+      "CD",
+      "Congo-Kinshasa",
+      "Congo, the Democratic Republic of the",
+      "Democratic Republic of Congo",
+      "DRC",
+      "RD Congo",
+      "Repubilika ya Kongo Demokratiki",
+      "Republiki ya Kongó Demokratiki",
+      "Ditunga dia Kongu wa Mungalaata",
+      "Jamhuri ya Kidemokrasia ya Kongo",
+      "Congo Kinshasa"
+    ],
+    "neighbors": [
+      "AGO",
+      "BDI",
+      "CAF",
+      "COG",
+      "RWA",
+      "SSD",
+      "UGA",
+      "ZMB"
+    ],
+    "center": [
+      25,
+      0
+    ]
+  },
+  {
+    "code": "ECU",
+    "name": "Ecuador",
+    "iso2": "EC",
+    "flag": "🇪🇨",
+    "continent": "South America",
+    "aliases": [
+      "Republic of Ecuador",
+      "EC",
+      "República del Ecuador"
+    ],
+    "neighbors": [
+      "COL",
+      "PER"
+    ],
+    "center": [
+      -77.5,
+      -2
+    ]
+  },
+  {
+    "code": "EGY",
+    "name": "Egypt",
+    "iso2": "EG",
+    "flag": "🇪🇬",
+    "continent": "Africa",
+    "aliases": [
+      "Arab Republic of Egypt",
+      "EG",
+      "مصر"
+    ],
+    "neighbors": [
+      "ISR",
+      "LBY",
+      "PSE",
+      "SDN"
+    ],
+    "center": [
+      30,
+      27
+    ]
+  },
+  {
+    "code": "SLV",
+    "name": "El Salvador",
+    "iso2": "SV",
+    "flag": "🇸🇻",
+    "continent": "North America",
+    "aliases": [
+      "Republic of El Salvador",
+      "SV",
+      "República de El Salvador"
+    ],
+    "neighbors": [
+      "GTM",
+      "HND"
+    ],
+    "center": [
+      -88.91667,
+      13.83333
+    ]
+  },
+  {
+    "code": "GNQ",
+    "name": "Equatorial Guinea",
+    "iso2": "GQ",
+    "flag": "🇬🇶",
+    "continent": "Africa",
+    "aliases": [
+      "Republic of Equatorial Guinea",
+      "GQ",
+      "República de Guinea Ecuatorial",
+      "République de Guinée équatoriale",
+      "República da Guiné Equatorial",
+      "Guinée équatoriale",
+      "Guiné Equatorial",
+      "Guinea Ecuatorial"
+    ],
+    "neighbors": [
+      "CMR",
+      "GAB"
+    ],
+    "center": [
+      10,
+      2
+    ]
+  },
+  {
+    "code": "ERI",
+    "name": "Eritrea",
+    "iso2": "ER",
+    "flag": "🇪🇷",
+    "continent": "Africa",
+    "aliases": [
+      "State of Eritrea",
+      "ER",
+      "ሃገረ ኤርትራ",
+      "Dawlat Iritriyá",
+      "ʾErtrā",
+      "Iritriyā",
+      "إريتريا",
+      "ኤርትራ"
+    ],
+    "neighbors": [
+      "DJI",
+      "ETH",
+      "SDN"
+    ],
+    "center": [
+      39,
+      15
+    ]
+  },
+  {
+    "code": "EST",
+    "name": "Estonia",
+    "iso2": "EE",
+    "flag": "🇪🇪",
+    "continent": "Europe",
+    "aliases": [
+      "Republic of Estonia",
+      "EE",
+      "Eesti",
+      "Eesti Vabariik"
+    ],
+    "neighbors": [
+      "LVA",
+      "RUS"
+    ],
+    "center": [
+      26,
+      59
+    ]
+  },
+  {
+    "code": "SWZ",
+    "name": "Eswatini",
+    "iso2": "SZ",
+    "flag": "🇸🇿",
+    "continent": "Africa",
+    "aliases": [
+      "Kingdom of Eswatini",
+      "SZ",
+      "Swaziland",
+      "weSwatini",
+      "Swatini",
+      "Ngwane",
+      "Umbuso weSwatini",
+      "eSwatini"
+    ],
+    "neighbors": [
+      "MOZ",
+      "ZAF"
+    ],
+    "center": [
+      31.5,
+      -26.5
+    ]
+  },
+  {
+    "code": "ETH",
+    "name": "Ethiopia",
+    "iso2": "ET",
+    "flag": "🇪🇹",
+    "continent": "Africa",
+    "aliases": [
+      "Federal Democratic Republic of Ethiopia",
+      "ET",
+      "ʾĪtyōṗṗyā",
+      "የኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ",
+      "ኢትዮጵያ"
+    ],
+    "neighbors": [
+      "DJI",
+      "ERI",
+      "KEN",
+      "SDN",
+      "SOM",
+      "SSD"
+    ],
+    "center": [
+      38,
+      8
+    ]
+  },
+  {
+    "code": "FJI",
+    "name": "Fiji",
+    "iso2": "FJ",
+    "flag": "🇫🇯",
+    "continent": "Oceania",
+    "aliases": [
+      "Republic of Fiji",
+      "FJ",
+      "Viti",
+      "Matanitu ko Viti",
+      "Fijī Gaṇarājya",
+      "फिजी"
+    ],
+    "neighbors": [],
+    "center": [
+      177.973,
+      -17.82303
+    ]
+  },
+  {
+    "code": "FIN",
+    "name": "Finland",
+    "iso2": "FI",
+    "flag": "🇫🇮",
+    "continent": "Europe",
+    "aliases": [
+      "Republic of Finland",
+      "FI",
+      "Suomi",
+      "Suomen tasavalta",
+      "Republiken Finland"
+    ],
+    "neighbors": [
+      "NOR",
+      "RUS",
+      "SWE"
+    ],
+    "center": [
+      26,
+      64
+    ]
+  },
+  {
+    "code": "FRA",
+    "name": "France",
+    "iso2": "FR",
+    "flag": "🇫🇷",
+    "continent": "Europe",
+    "aliases": [
+      "French Republic",
+      "FR",
+      "République française"
+    ],
+    "neighbors": [
+      "AND",
+      "BEL",
+      "CHE",
+      "DEU",
+      "ESP",
+      "ITA",
+      "LUX",
+      "MCO"
+    ],
+    "center": [
+      2,
+      46
+    ]
+  },
+  {
+    "code": "GAB",
+    "name": "Gabon",
+    "iso2": "GA",
+    "flag": "🇬🇦",
+    "continent": "Africa",
+    "aliases": [
+      "Gabonese Republic",
+      "GA",
+      "République Gabonaise"
+    ],
+    "neighbors": [
+      "CMR",
+      "COG",
+      "GNQ"
+    ],
+    "center": [
+      11.75,
+      -1
+    ]
+  },
+  {
+    "code": "GMB",
+    "name": "Gambia",
+    "iso2": "GM",
+    "flag": "🇬🇲",
+    "continent": "Africa",
+    "aliases": [
+      "Republic of the Gambia",
+      "GM"
+    ],
+    "neighbors": [
+      "SEN"
+    ],
+    "center": [
+      -15.3959,
+      13.45105
+    ]
+  },
+  {
+    "code": "GEO",
+    "name": "Georgia",
+    "iso2": "GE",
+    "flag": "🇬🇪",
+    "continent": "Asia",
+    "aliases": [
+      "GE",
+      "Sakartvelo",
+      "საქართველო"
+    ],
+    "neighbors": [
+      "ARM",
+      "AZE",
+      "RUS",
+      "TUR"
+    ],
+    "center": [
+      43.5,
+      42
+    ]
+  },
+  {
+    "code": "DEU",
+    "name": "Germany",
+    "iso2": "DE",
+    "flag": "🇩🇪",
+    "continent": "Europe",
+    "aliases": [
+      "Federal Republic of Germany",
+      "DE",
+      "Bundesrepublik Deutschland",
+      "Deutschland"
+    ],
+    "neighbors": [
+      "AUT",
+      "BEL",
+      "CHE",
+      "CZE",
+      "DNK",
+      "FRA",
+      "LUX",
+      "NLD",
+      "POL"
+    ],
+    "center": [
+      9,
+      51
+    ]
+  },
+  {
+    "code": "GHA",
+    "name": "Ghana",
+    "iso2": "GH",
+    "flag": "🇬🇭",
+    "continent": "Africa",
+    "aliases": [
+      "Republic of Ghana",
+      "GH"
+    ],
+    "neighbors": [
+      "BFA",
+      "CIV",
+      "TGO"
+    ],
+    "center": [
+      -2,
+      8
+    ]
+  },
+  {
+    "code": "GRC",
+    "name": "Greece",
+    "iso2": "GR",
+    "flag": "🇬🇷",
+    "continent": "Europe",
+    "aliases": [
+      "Hellenic Republic",
+      "GR",
+      "Elláda",
+      "Ελληνική Δημοκρατία",
+      "Ελλάδα"
+    ],
+    "neighbors": [
+      "ALB",
+      "BGR",
+      "MKD",
+      "TUR"
+    ],
+    "center": [
+      22,
+      39
+    ]
+  },
+  {
+    "code": "GRD",
+    "name": "Grenada",
+    "iso2": "GD",
+    "flag": "🇬🇩",
+    "continent": "North America",
+    "aliases": [
+      "GD"
+    ],
+    "neighbors": [],
+    "center": [
+      -61.66667,
+      12.11667
+    ]
+  },
+  {
+    "code": "GTM",
+    "name": "Guatemala",
+    "iso2": "GT",
+    "flag": "🇬🇹",
+    "continent": "North America",
+    "aliases": [
+      "Republic of Guatemala",
+      "GT"
+    ],
+    "neighbors": [
+      "BLZ",
+      "HND",
+      "MEX",
+      "SLV"
+    ],
+    "center": [
+      -90.25,
+      15.5
+    ]
+  },
+  {
+    "code": "GIN",
+    "name": "Guinea",
+    "iso2": "GN",
+    "flag": "🇬🇳",
+    "continent": "Africa",
+    "aliases": [
+      "Republic of Guinea",
+      "GN",
+      "République de Guinée",
+      "Guinée"
+    ],
+    "neighbors": [
+      "CIV",
+      "GNB",
+      "LBR",
+      "MLI",
+      "SEN",
+      "SLE"
+    ],
+    "center": [
+      -10,
+      11
+    ]
+  },
+  {
+    "code": "GNB",
+    "name": "Guinea-Bissau",
+    "iso2": "GW",
+    "flag": "🇬🇼",
+    "continent": "Africa",
+    "aliases": [
+      "Republic of Guinea-Bissau",
+      "GW",
+      "República da Guiné-Bissau",
+      "Guiné-Bissau"
+    ],
+    "neighbors": [
+      "GIN",
+      "SEN"
+    ],
+    "center": [
+      -15,
+      12
+    ]
+  },
+  {
+    "code": "GUY",
+    "name": "Guyana",
+    "iso2": "GY",
+    "flag": "🇬🇾",
+    "continent": "South America",
+    "aliases": [
+      "Co-operative Republic of Guyana",
+      "GY"
+    ],
+    "neighbors": [
+      "BRA",
+      "SUR",
+      "VEN"
+    ],
+    "center": [
+      -59,
+      5
+    ]
+  },
+  {
+    "code": "HTI",
+    "name": "Haiti",
+    "iso2": "HT",
+    "flag": "🇭🇹",
+    "continent": "North America",
+    "aliases": [
+      "Republic of Haiti",
+      "HT",
+      "République d'Haïti",
+      "Repiblik Ayiti",
+      "Haïti",
+      "Ayiti"
+    ],
+    "neighbors": [
+      "DOM"
+    ],
+    "center": [
+      -72.41667,
+      19
+    ]
+  },
+  {
+    "code": "HND",
+    "name": "Honduras",
+    "iso2": "HN",
+    "flag": "🇭🇳",
+    "continent": "North America",
+    "aliases": [
+      "Republic of Honduras",
+      "HN",
+      "República de Honduras"
+    ],
+    "neighbors": [
+      "GTM",
+      "NIC",
+      "SLV"
+    ],
+    "center": [
+      -86.5,
+      15
+    ]
+  },
+  {
+    "code": "HUN",
+    "name": "Hungary",
+    "iso2": "HU",
+    "flag": "🇭🇺",
+    "continent": "Europe",
+    "aliases": [
+      "HU",
+      "Magyarország"
+    ],
+    "neighbors": [
+      "AUT",
+      "HRV",
+      "ROU",
+      "SRB",
+      "SVK",
+      "SVN",
+      "UKR"
+    ],
+    "center": [
+      20,
+      47
+    ]
+  },
+  {
+    "code": "ISL",
+    "name": "Iceland",
+    "iso2": "IS",
+    "flag": "🇮🇸",
+    "continent": "Europe",
+    "aliases": [
+      "IS",
+      "Island",
+      "Republic of Iceland",
+      "Lýðveldið Ísland",
+      "Ísland"
+    ],
+    "neighbors": [],
+    "center": [
+      -18,
+      65
+    ]
+  },
+  {
+    "code": "IND",
+    "name": "India",
+    "iso2": "IN",
+    "flag": "🇮🇳",
+    "continent": "Asia",
+    "aliases": [
+      "Republic of India",
+      "IN",
+      "Bhārat",
+      "Bharat Ganrajya",
+      "இந்தியா",
+      "भारत"
+    ],
+    "neighbors": [
+      "BGD",
+      "BTN",
+      "CHN",
+      "MMR",
+      "NPL",
+      "PAK"
+    ],
+    "center": [
+      77,
+      20
+    ]
+  },
+  {
+    "code": "IDN",
+    "name": "Indonesia",
+    "iso2": "ID",
+    "flag": "🇮🇩",
+    "continent": "Asia",
+    "aliases": [
+      "Republic of Indonesia",
+      "ID",
+      "Republik Indonesia"
+    ],
+    "neighbors": [
+      "MYS",
+      "PNG",
+      "TLS"
+    ],
+    "center": [
+      120,
+      -5
+    ]
+  },
+  {
+    "code": "IRN",
+    "name": "Iran",
+    "iso2": "IR",
+    "flag": "🇮🇷",
+    "continent": "Asia",
+    "aliases": [
+      "Islamic Republic of Iran",
+      "IR",
+      "Iran, Islamic Republic of",
+      "Jomhuri-ye Eslāmi-ye Irān",
+      "ایران"
+    ],
+    "neighbors": [
+      "AFG",
+      "ARM",
+      "AZE",
+      "IRQ",
+      "PAK",
+      "TKM",
+      "TUR"
+    ],
+    "center": [
+      53,
+      32
+    ]
+  },
+  {
+    "code": "IRQ",
+    "name": "Iraq",
+    "iso2": "IQ",
+    "flag": "🇮🇶",
+    "continent": "Asia",
+    "aliases": [
+      "Republic of Iraq",
+      "IQ",
+      "Jumhūriyyat al-‘Irāq",
+      "العراق",
+      "ܩܘܼܛܢܵܐ",
+      "کۆماری"
+    ],
+    "neighbors": [
+      "IRN",
+      "JOR",
+      "KWT",
+      "SAU",
+      "SYR",
+      "TUR"
+    ],
+    "center": [
+      44,
+      33
+    ]
+  },
+  {
+    "code": "IRL",
+    "name": "Ireland",
+    "iso2": "IE",
+    "flag": "🇮🇪",
+    "continent": "Europe",
+    "aliases": [
+      "Republic of Ireland",
+      "IE",
+      "Éire",
+      "Poblacht na hÉireann"
+    ],
+    "neighbors": [
+      "GBR"
+    ],
+    "center": [
+      -8,
+      53
+    ]
+  },
+  {
+    "code": "ISR",
+    "name": "Israel",
+    "iso2": "IL",
+    "flag": "🇮🇱",
+    "continent": "Asia",
+    "aliases": [
+      "State of Israel",
+      "IL",
+      "Medīnat Yisrā'el",
+      "إسرائيل",
+      "ישראל"
+    ],
+    "neighbors": [
+      "EGY",
+      "JOR",
+      "LBN",
+      "PSE",
+      "SYR"
+    ],
+    "center": [
+      34.80095,
+      31.45527
+    ]
+  },
+  {
+    "code": "ITA",
+    "name": "Italy",
+    "iso2": "IT",
+    "flag": "🇮🇹",
+    "continent": "Europe",
+    "aliases": [
+      "Italian Republic",
+      "IT",
+      "Repubblica italiana",
+      "Italia"
+    ],
+    "neighbors": [
+      "AUT",
+      "CHE",
+      "FRA",
+      "SMR",
+      "SVN",
+      "VAT"
+    ],
+    "center": [
+      12.83333,
+      42.83333
+    ]
+  },
+  {
+    "code": "CIV",
+    "name": "Ivory Coast",
+    "iso2": "CI",
+    "flag": "🇨🇮",
+    "continent": "Africa",
+    "aliases": [
+      "Republic of Côte d'Ivoire",
+      "CI",
+      "Côte d'Ivoire",
+      "Cote d'Ivoire",
+      "République de Côte d'Ivoire"
+    ],
+    "neighbors": [
+      "BFA",
+      "GHA",
+      "GIN",
+      "LBR",
+      "MLI"
+    ],
+    "center": [
+      -5,
+      8
+    ]
+  },
+  {
+    "code": "JAM",
+    "name": "Jamaica",
+    "iso2": "JM",
+    "flag": "🇯🇲",
+    "continent": "North America",
+    "aliases": [
+      "JM"
+    ],
+    "neighbors": [],
+    "center": [
+      -77.5,
+      18.25
+    ]
+  },
+  {
+    "code": "JPN",
+    "name": "Japan",
+    "iso2": "JP",
+    "flag": "🇯🇵",
+    "continent": "Asia",
+    "aliases": [
+      "JP",
+      "Nippon",
+      "Nihon",
+      "日本"
+    ],
+    "neighbors": [],
+    "center": [
+      138,
+      36
+    ]
+  },
+  {
+    "code": "JOR",
+    "name": "Jordan",
+    "iso2": "JO",
+    "flag": "🇯🇴",
+    "continent": "Asia",
+    "aliases": [
+      "Hashemite Kingdom of Jordan",
+      "JO",
+      "al-Mamlakah al-Urdunīyah al-Hāshimīyah",
+      "الأردن"
+    ],
+    "neighbors": [
+      "IRQ",
+      "ISR",
+      "PSE",
+      "SAU",
+      "SYR"
+    ],
+    "center": [
+      36,
+      31
+    ]
+  },
+  {
+    "code": "KAZ",
+    "name": "Kazakhstan",
+    "iso2": "KZ",
+    "flag": "🇰🇿",
+    "continent": "Asia",
+    "aliases": [
+      "Republic of Kazakhstan",
+      "KZ",
+      "Qazaqstan",
+      "Казахстан",
+      "Қазақстан Республикасы",
+      "Qazaqstan Respublïkası",
+      "Республика Казахстан",
+      "Respublika Kazakhstan",
+      "Қазақстан"
+    ],
+    "neighbors": [
+      "CHN",
+      "KGZ",
+      "RUS",
+      "TKM",
+      "UZB"
+    ],
+    "center": [
+      68,
+      48
+    ]
+  },
+  {
+    "code": "KEN",
+    "name": "Kenya",
+    "iso2": "KE",
+    "flag": "🇰🇪",
+    "continent": "Africa",
+    "aliases": [
+      "Republic of Kenya",
+      "KE",
+      "Jamhuri ya Kenya"
+    ],
+    "neighbors": [
+      "ETH",
+      "SOM",
+      "SSD",
+      "TZA",
+      "UGA"
+    ],
+    "center": [
+      38,
+      1
+    ]
+  },
+  {
+    "code": "KIR",
+    "name": "Kiribati",
+    "iso2": "KI",
+    "flag": "🇰🇮",
+    "continent": "Oceania",
+    "aliases": [
+      "Independent and Sovereign Republic of Kiribati",
+      "KI",
+      "Republic of Kiribati",
+      "Ribaberiki Kiribati"
+    ],
+    "neighbors": [],
+    "center": [
+      -157.37435,
+      1.85358
+    ]
+  },
+  {
+    "code": "XKX",
+    "name": "Kosovo",
+    "iso2": "XK",
+    "flag": "🇽🇰",
+    "continent": "Europe",
+    "aliases": [
+      "Republic of Kosovo",
+      "XK",
+      "Република Косово",
+      "Kosova",
+      "Косово"
+    ],
+    "neighbors": [
+      "ALB",
+      "MKD",
+      "MNE",
+      "SRB"
+    ],
+    "center": [
+      21.16667,
+      42.66667
+    ]
+  },
+  {
+    "code": "KWT",
+    "name": "Kuwait",
+    "iso2": "KW",
+    "flag": "🇰🇼",
+    "continent": "Asia",
+    "aliases": [
+      "State of Kuwait",
+      "KW",
+      "Dawlat al-Kuwait",
+      "الكويت"
+    ],
+    "neighbors": [
+      "IRQ",
+      "SAU"
+    ],
+    "center": [
+      47.56332,
+      29.31559
+    ]
+  },
+  {
+    "code": "KGZ",
+    "name": "Kyrgyzstan",
+    "iso2": "KG",
+    "flag": "🇰🇬",
+    "continent": "Asia",
+    "aliases": [
+      "Kyrgyz Republic",
+      "KG",
+      "Киргизия",
+      "Кыргыз Республикасы",
+      "Kyrgyz Respublikasy",
+      "Кыргызстан"
+    ],
+    "neighbors": [
+      "CHN",
+      "KAZ",
+      "TJK",
+      "UZB"
+    ],
+    "center": [
+      75,
+      41
+    ]
+  },
+  {
+    "code": "LAO",
+    "name": "Laos",
+    "iso2": "LA",
+    "flag": "🇱🇦",
+    "continent": "Asia",
+    "aliases": [
+      "Lao People's Democratic Republic",
+      "LA",
+      "Lao",
+      "Sathalanalat Paxathipatai Paxaxon Lao",
+      "ສປປລາວ"
+    ],
+    "neighbors": [
+      "CHN",
+      "KHM",
+      "MMR",
+      "THA",
+      "VNM"
+    ],
+    "center": [
+      105,
+      18
+    ]
+  },
+  {
+    "code": "LVA",
+    "name": "Latvia",
+    "iso2": "LV",
+    "flag": "🇱🇻",
+    "continent": "Europe",
+    "aliases": [
+      "Republic of Latvia",
+      "LV",
+      "Latvijas Republika",
+      "Latvija"
+    ],
+    "neighbors": [
+      "BLR",
+      "EST",
+      "LTU",
+      "RUS"
+    ],
+    "center": [
+      25,
+      57
+    ]
+  },
+  {
+    "code": "LBN",
+    "name": "Lebanon",
+    "iso2": "LB",
+    "flag": "🇱🇧",
+    "continent": "Asia",
+    "aliases": [
+      "Lebanese Republic",
+      "LB",
+      "Al-Jumhūrīyah Al-Libnānīyah",
+      "لبنان",
+      "Liban"
+    ],
+    "neighbors": [
+      "ISR",
+      "SYR"
+    ],
+    "center": [
+      35.83333,
+      33.83333
+    ]
+  },
+  {
+    "code": "LSO",
+    "name": "Lesotho",
+    "iso2": "LS",
+    "flag": "🇱🇸",
+    "continent": "Africa",
+    "aliases": [
+      "Kingdom of Lesotho",
+      "LS",
+      "Muso oa Lesotho"
+    ],
+    "neighbors": [
+      "ZAF"
+    ],
+    "center": [
+      28.5,
+      -29.5
+    ]
+  },
+  {
+    "code": "LBR",
+    "name": "Liberia",
+    "iso2": "LR",
+    "flag": "🇱🇷",
+    "continent": "Africa",
+    "aliases": [
+      "Republic of Liberia",
+      "LR"
+    ],
+    "neighbors": [
+      "CIV",
+      "GIN",
+      "SLE"
+    ],
+    "center": [
+      -9.5,
+      6.5
+    ]
+  },
+  {
+    "code": "LBY",
+    "name": "Libya",
+    "iso2": "LY",
+    "flag": "🇱🇾",
+    "continent": "Africa",
+    "aliases": [
+      "State of Libya",
+      "LY",
+      "Dawlat Libya",
+      "ليبيا"
+    ],
+    "neighbors": [
+      "DZA",
+      "EGY",
+      "NER",
+      "SDN",
+      "TCD",
+      "TUN"
+    ],
+    "center": [
+      17,
+      25
+    ]
+  },
+  {
+    "code": "LIE",
+    "name": "Liechtenstein",
+    "iso2": "LI",
+    "flag": "🇱🇮",
+    "continent": "Europe",
+    "aliases": [
+      "Principality of Liechtenstein",
+      "LI",
+      "Fürstentum Liechtenstein"
+    ],
+    "neighbors": [
+      "AUT",
+      "CHE"
+    ],
+    "center": [
+      9.53575,
+      47.13667
+    ]
+  },
+  {
+    "code": "LTU",
+    "name": "Lithuania",
+    "iso2": "LT",
+    "flag": "🇱🇹",
+    "continent": "Europe",
+    "aliases": [
+      "Republic of Lithuania",
+      "LT",
+      "Lietuvos Respublika",
+      "Lietuva"
+    ],
+    "neighbors": [
+      "BLR",
+      "LVA",
+      "POL",
+      "RUS"
+    ],
+    "center": [
+      24,
+      56
+    ]
+  },
+  {
+    "code": "LUX",
+    "name": "Luxembourg",
+    "iso2": "LU",
+    "flag": "🇱🇺",
+    "continent": "Europe",
+    "aliases": [
+      "Grand Duchy of Luxembourg",
+      "LU",
+      "Grand-Duché de Luxembourg",
+      "Großherzogtum Luxemburg",
+      "Groussherzogtum Lëtzebuerg",
+      "Luxemburg",
+      "Lëtzebuerg"
+    ],
+    "neighbors": [
+      "BEL",
+      "DEU",
+      "FRA"
+    ],
+    "center": [
+      6.16667,
+      49.75
+    ]
+  },
+  {
+    "code": "MDG",
+    "name": "Madagascar",
+    "iso2": "MG",
+    "flag": "🇲🇬",
+    "continent": "Africa",
+    "aliases": [
+      "Republic of Madagascar",
+      "MG",
+      "Repoblikan'i Madagasikara",
+      "République de Madagascar",
+      "Madagasikara"
+    ],
+    "neighbors": [],
+    "center": [
+      47,
+      -20
+    ]
+  },
+  {
+    "code": "MWI",
+    "name": "Malawi",
+    "iso2": "MW",
+    "flag": "🇲🇼",
+    "continent": "Africa",
+    "aliases": [
+      "Republic of Malawi",
+      "MW",
+      "Malaŵi"
+    ],
+    "neighbors": [
+      "MOZ",
+      "TZA",
+      "ZMB"
+    ],
+    "center": [
+      34,
+      -13.5
+    ]
+  },
+  {
+    "code": "MYS",
+    "name": "Malaysia",
+    "iso2": "MY",
+    "flag": "🇲🇾",
+    "continent": "Asia",
+    "aliases": [
+      "MY",
+      "مليسيا"
+    ],
+    "neighbors": [
+      "BRN",
+      "IDN",
+      "THA"
+    ],
+    "center": [
+      112.5,
+      2.5
+    ]
+  },
+  {
+    "code": "MDV",
+    "name": "Maldives",
+    "iso2": "MV",
+    "flag": "🇲🇻",
+    "continent": "Asia",
+    "aliases": [
+      "Republic of the Maldives",
+      "MV",
+      "Maldive Islands",
+      "Dhivehi Raajjeyge Jumhooriyya",
+      "ދިވެހިރާއްޖޭގެ"
+    ],
+    "neighbors": [],
+    "center": [
+      73.50308,
+      4.19702
+    ]
+  },
+  {
+    "code": "MLI",
+    "name": "Mali",
+    "iso2": "ML",
+    "flag": "🇲🇱",
+    "continent": "Africa",
+    "aliases": [
+      "Republic of Mali",
+      "ML",
+      "République du Mali"
+    ],
+    "neighbors": [
+      "BFA",
+      "CIV",
+      "DZA",
+      "GIN",
+      "MRT",
+      "NER",
+      "SEN"
+    ],
+    "center": [
+      -4,
+      17
+    ]
+  },
+  {
+    "code": "MLT",
+    "name": "Malta",
+    "iso2": "MT",
+    "flag": "🇲🇹",
+    "continent": "Europe",
+    "aliases": [
+      "Republic of Malta",
+      "MT",
+      "Repubblika ta' Malta"
+    ],
+    "neighbors": [],
+    "center": [
+      14.44366,
+      35.88955
+    ]
+  },
+  {
+    "code": "MHL",
+    "name": "Marshall Islands",
+    "iso2": "MH",
+    "flag": "🇲🇭",
+    "continent": "Oceania",
+    "aliases": [
+      "Republic of the Marshall Islands",
+      "MH",
+      "Aolepān Aorōkin M̧ajeļ",
+      "M̧ajeļ"
+    ],
+    "neighbors": [],
+    "center": [
+      171.18441,
+      7.10262
+    ]
+  },
+  {
+    "code": "MRT",
+    "name": "Mauritania",
+    "iso2": "MR",
+    "flag": "🇲🇷",
+    "continent": "Africa",
+    "aliases": [
+      "Islamic Republic of Mauritania",
+      "MR",
+      "al-Jumhūriyyah al-ʾIslāmiyyah al-Mūrītāniyyah",
+      "موريتانيا"
+    ],
+    "neighbors": [
+      "DZA",
+      "MLI",
+      "SEN"
+    ],
+    "center": [
+      -12,
+      20
+    ]
+  },
+  {
+    "code": "MUS",
+    "name": "Mauritius",
+    "iso2": "MU",
+    "flag": "🇲🇺",
+    "continent": "Africa",
+    "aliases": [
+      "Republic of Mauritius",
+      "MU",
+      "République de Maurice",
+      "Maurice",
+      "Moris"
+    ],
+    "neighbors": [],
+    "center": [
+      57.55,
+      -20.28333
+    ]
+  },
+  {
+    "code": "MEX",
+    "name": "Mexico",
+    "iso2": "MX",
+    "flag": "🇲🇽",
+    "continent": "North America",
+    "aliases": [
+      "United Mexican States",
+      "MX",
+      "Mexicanos",
+      "Estados Unidos Mexicanos",
+      "México"
+    ],
+    "neighbors": [
+      "BLZ",
+      "GTM",
+      "USA"
+    ],
+    "center": [
+      -102,
+      23
+    ]
+  },
+  {
+    "code": "FSM",
+    "name": "Micronesia",
+    "iso2": "FM",
+    "flag": "🇫🇲",
+    "continent": "Oceania",
+    "aliases": [
+      "Federated States of Micronesia",
+      "FM",
+      "Micronesia, Federated States of"
+    ],
+    "neighbors": [],
+    "center": [
+      158.25,
+      6.91667
+    ]
+  },
+  {
+    "code": "MDA",
+    "name": "Moldova",
+    "iso2": "MD",
+    "flag": "🇲🇩",
+    "continent": "Europe",
+    "aliases": [
+      "Republic of Moldova",
+      "MD",
+      "Moldova, Republic of",
+      "Republica Moldova"
+    ],
+    "neighbors": [
+      "ROU",
+      "UKR"
+    ],
+    "center": [
+      29,
+      47
+    ]
+  },
+  {
+    "code": "MCO",
+    "name": "Monaco",
+    "iso2": "MC",
+    "flag": "🇲🇨",
+    "continent": "Europe",
+    "aliases": [
+      "Principality of Monaco",
+      "MC",
+      "Principauté de Monaco"
+    ],
+    "neighbors": [
+      "FRA"
+    ],
+    "center": [
+      7.40726,
+      43.75256
+    ]
+  },
+  {
+    "code": "MNG",
+    "name": "Mongolia",
+    "iso2": "MN",
+    "flag": "🇲🇳",
+    "continent": "Asia",
+    "aliases": [
+      "MN",
+      "Монгол улс"
+    ],
+    "neighbors": [
+      "CHN",
+      "RUS"
+    ],
+    "center": [
+      105,
+      46
+    ]
+  },
+  {
+    "code": "MNE",
+    "name": "Montenegro",
+    "iso2": "ME",
+    "flag": "🇲🇪",
+    "continent": "Europe",
+    "aliases": [
+      "ME",
+      "Crna Gora",
+      "Црна Гора"
+    ],
+    "neighbors": [
+      "ALB",
+      "BIH",
+      "HRV",
+      "SRB",
+      "XKX"
+    ],
+    "center": [
+      19.3,
+      42.5
+    ]
+  },
+  {
+    "code": "MAR",
+    "name": "Morocco",
+    "iso2": "MA",
+    "flag": "🇲🇦",
+    "continent": "Africa",
+    "aliases": [
+      "Kingdom of Morocco",
+      "MA",
+      "Al-Mamlakah al-Maġribiyah",
+      "المغرب",
+      "ⵍⵎⴰⵖⵔⵉⴱ"
+    ],
+    "neighbors": [
+      "DZA",
+      "ESP"
+    ],
+    "center": [
+      -5,
+      32
+    ]
+  },
+  {
+    "code": "MOZ",
+    "name": "Mozambique",
+    "iso2": "MZ",
+    "flag": "🇲🇿",
+    "continent": "Africa",
+    "aliases": [
+      "Republic of Mozambique",
+      "MZ",
+      "República de Moçambique",
+      "Moçambique"
+    ],
+    "neighbors": [
+      "MWI",
+      "SWZ",
+      "TZA",
+      "ZAF",
+      "ZMB",
+      "ZWE"
+    ],
+    "center": [
+      35,
+      -18.25
+    ]
+  },
+  {
+    "code": "MMR",
+    "name": "Myanmar",
+    "iso2": "MM",
+    "flag": "🇲🇲",
+    "continent": "Asia",
+    "aliases": [
+      "Republic of the Union of Myanmar",
+      "MM",
+      "Burma",
+      "Pyidaunzu Thanmăda Myăma Nainngandaw",
+      "မြန်မာ"
+    ],
+    "neighbors": [
+      "BGD",
+      "CHN",
+      "IND",
+      "LAO",
+      "THA"
+    ],
+    "center": [
+      98,
+      22
+    ]
+  },
+  {
+    "code": "NAM",
+    "name": "Namibia",
+    "iso2": "NA",
+    "flag": "🇳🇦",
+    "continent": "Africa",
+    "aliases": [
+      "Republic of Namibia",
+      "NA",
+      "Namibië"
+    ],
+    "neighbors": [
+      "AGO",
+      "BWA",
+      "ZAF",
+      "ZMB"
+    ],
+    "center": [
+      17,
+      -22
+    ]
+  },
+  {
+    "code": "NRU",
+    "name": "Nauru",
+    "iso2": "NR",
+    "flag": "🇳🇷",
+    "continent": "Oceania",
+    "aliases": [
+      "Republic of Nauru",
+      "NR",
+      "Naoero",
+      "Pleasant Island",
+      "Ripublik Naoero"
+    ],
+    "neighbors": [],
+    "center": [
+      166.91667,
+      -0.53333
+    ]
+  },
+  {
+    "code": "NPL",
+    "name": "Nepal",
+    "iso2": "NP",
+    "flag": "🇳🇵",
+    "continent": "Asia",
+    "aliases": [
+      "Federal Democratic Republic of Nepal",
+      "NP",
+      "Loktāntrik Ganatantra Nepāl",
+      "नेपाल"
+    ],
+    "neighbors": [
+      "CHN",
+      "IND"
+    ],
+    "center": [
+      84,
+      28
+    ]
+  },
+  {
+    "code": "NLD",
+    "name": "Netherlands",
+    "iso2": "NL",
+    "flag": "🇳🇱",
+    "continent": "Europe",
+    "aliases": [
+      "Kingdom of the Netherlands",
+      "NL",
+      "Holland",
+      "Nederland",
+      "The Netherlands"
+    ],
+    "neighbors": [
+      "BEL",
+      "DEU"
+    ],
+    "center": [
+      5.75,
+      52.5
+    ]
+  },
+  {
+    "code": "NZL",
+    "name": "New Zealand",
+    "iso2": "NZ",
+    "flag": "🇳🇿",
+    "continent": "Oceania",
+    "aliases": [
+      "NZ",
+      "Aotearoa"
+    ],
+    "neighbors": [],
+    "center": [
+      174,
+      -41
+    ]
+  },
+  {
+    "code": "NIC",
+    "name": "Nicaragua",
+    "iso2": "NI",
+    "flag": "🇳🇮",
+    "continent": "North America",
+    "aliases": [
+      "Republic of Nicaragua",
+      "NI",
+      "República de Nicaragua"
+    ],
+    "neighbors": [
+      "CRI",
+      "HND"
+    ],
+    "center": [
+      -85,
+      13
+    ]
+  },
+  {
+    "code": "NER",
+    "name": "Niger",
+    "iso2": "NE",
+    "flag": "🇳🇪",
+    "continent": "Africa",
+    "aliases": [
+      "Republic of Niger",
+      "NE",
+      "Nijar"
+    ],
+    "neighbors": [
+      "BEN",
+      "BFA",
+      "DZA",
+      "LBY",
+      "MLI",
+      "NGA",
+      "TCD"
+    ],
+    "center": [
+      8,
+      16
+    ]
+  },
+  {
+    "code": "NGA",
+    "name": "Nigeria",
+    "iso2": "NG",
+    "flag": "🇳🇬",
+    "continent": "Africa",
+    "aliases": [
+      "Federal Republic of Nigeria",
+      "NG",
+      "Nijeriya",
+      "Naíjíríà"
+    ],
+    "neighbors": [
+      "BEN",
+      "CMR",
+      "NER",
+      "TCD"
+    ],
+    "center": [
+      8,
+      10
+    ]
+  },
+  {
+    "code": "PRK",
+    "name": "North Korea",
+    "iso2": "KP",
+    "flag": "🇰🇵",
+    "continent": "Asia",
+    "aliases": [
+      "Democratic People's Republic of Korea",
+      "KP",
+      "DPRK",
+      "조선민주주의인민공화국",
+      "Chosŏn Minjujuŭi Inmin Konghwaguk",
+      "Korea, Democratic People's Republic of",
+      "북한",
+      "북조선",
+      "조선"
+    ],
+    "neighbors": [
+      "CHN",
+      "KOR",
+      "RUS"
+    ],
+    "center": [
+      127,
+      40
+    ]
+  },
+  {
+    "code": "MKD",
+    "name": "North Macedonia",
+    "iso2": "MK",
+    "flag": "🇲🇰",
+    "continent": "Europe",
+    "aliases": [
+      "Republic of North Macedonia",
+      "MK",
+      "The former Yugoslav Republic of Macedonia",
+      "Macedonia, The Former Yugoslav Republic of",
+      "Република Северна Македонија",
+      "Macedonia",
+      "Македонија"
+    ],
+    "neighbors": [
+      "ALB",
+      "BGR",
+      "GRC",
+      "SRB",
+      "XKX"
+    ],
+    "center": [
+      22,
+      41.83333
+    ]
+  },
+  {
+    "code": "NOR",
+    "name": "Norway",
+    "iso2": "NO",
+    "flag": "🇳🇴",
+    "continent": "Europe",
+    "aliases": [
+      "Kingdom of Norway",
+      "NO",
+      "Norge",
+      "Noreg",
+      "Kongeriket Norge",
+      "Kongeriket Noreg",
+      "Norgga"
+    ],
+    "neighbors": [
+      "FIN",
+      "RUS",
+      "SWE"
+    ],
+    "center": [
+      10,
+      62
+    ]
+  },
+  {
+    "code": "OMN",
+    "name": "Oman",
+    "iso2": "OM",
+    "flag": "🇴🇲",
+    "continent": "Asia",
+    "aliases": [
+      "Sultanate of Oman",
+      "OM",
+      "Salṭanat ʻUmān",
+      "عمان"
+    ],
+    "neighbors": [
+      "ARE",
+      "SAU",
+      "YEM"
+    ],
+    "center": [
+      57,
+      21
+    ]
+  },
+  {
+    "code": "PAK",
+    "name": "Pakistan",
+    "iso2": "PK",
+    "flag": "🇵🇰",
+    "continent": "Asia",
+    "aliases": [
+      "Islamic Republic of Pakistan",
+      "PK",
+      "Pākistān",
+      "Islāmī Jumhūriya'eh Pākistān",
+      "پاكستان"
+    ],
+    "neighbors": [
+      "AFG",
+      "CHN",
+      "IND",
+      "IRN"
+    ],
+    "center": [
+      70,
+      30
+    ]
+  },
+  {
+    "code": "PLW",
+    "name": "Palau",
+    "iso2": "PW",
+    "flag": "🇵🇼",
+    "continent": "Oceania",
+    "aliases": [
+      "Republic of Palau",
+      "PW",
+      "Beluu er a Belau",
+      "Belau"
+    ],
+    "neighbors": [],
+    "center": [
+      134.58142,
+      7.51379
+    ]
+  },
+  {
+    "code": "PSE",
+    "name": "Palestine",
+    "iso2": "PS",
+    "flag": "🇵🇸",
+    "continent": "Asia",
+    "aliases": [
+      "State of Palestine",
+      "PS",
+      "Palestine, State of",
+      "Dawlat Filasṭin",
+      "فلسطين"
+    ],
+    "neighbors": [
+      "EGY",
+      "ISR",
+      "JOR"
+    ],
+    "center": [
+      35.2,
+      31.9
+    ]
+  },
+  {
+    "code": "PAN",
+    "name": "Panama",
+    "iso2": "PA",
+    "flag": "🇵🇦",
+    "continent": "North America",
+    "aliases": [
+      "Republic of Panama",
+      "PA",
+      "República de Panamá",
+      "Panamá"
+    ],
+    "neighbors": [
+      "COL",
+      "CRI"
+    ],
+    "center": [
+      -80,
+      9
+    ]
+  },
+  {
+    "code": "PNG",
+    "name": "Papua New Guinea",
+    "iso2": "PG",
+    "flag": "🇵🇬",
+    "continent": "Oceania",
+    "aliases": [
+      "Independent State of Papua New Guinea",
+      "PG",
+      "Independen Stet bilong Papua Niugini",
+      "Papua Niu Gini",
+      "Papua Niugini"
+    ],
+    "neighbors": [
+      "IDN"
+    ],
+    "center": [
+      147,
+      -6
+    ]
+  },
+  {
+    "code": "PRY",
+    "name": "Paraguay",
+    "iso2": "PY",
+    "flag": "🇵🇾",
+    "continent": "South America",
+    "aliases": [
+      "Republic of Paraguay",
+      "PY",
+      "República del Paraguay",
+      "Tetã Paraguái",
+      "Paraguái"
+    ],
+    "neighbors": [
+      "ARG",
+      "BOL",
+      "BRA"
+    ],
+    "center": [
+      -58,
+      -23
+    ]
+  },
+  {
+    "code": "PER",
+    "name": "Peru",
+    "iso2": "PE",
+    "flag": "🇵🇪",
+    "continent": "South America",
+    "aliases": [
+      "Republic of Peru",
+      "PE",
+      "República del Perú",
+      "Piruw",
+      "Perú"
+    ],
+    "neighbors": [
+      "BOL",
+      "BRA",
+      "CHL",
+      "COL",
+      "ECU"
+    ],
+    "center": [
+      -76,
+      -10
+    ]
+  },
+  {
+    "code": "PHL",
+    "name": "Philippines",
+    "iso2": "PH",
+    "flag": "🇵🇭",
+    "continent": "Asia",
+    "aliases": [
+      "Republic of the Philippines",
+      "PH",
+      "Repúblika ng Pilipinas",
+      "Pilipinas"
+    ],
+    "neighbors": [],
+    "center": [
+      121.4204,
+      15.94734
+    ]
+  },
+  {
+    "code": "POL",
+    "name": "Poland",
+    "iso2": "PL",
+    "flag": "🇵🇱",
+    "continent": "Europe",
+    "aliases": [
+      "Republic of Poland",
+      "PL",
+      "Rzeczpospolita Polska",
+      "Polska"
+    ],
+    "neighbors": [
+      "BLR",
+      "CZE",
+      "DEU",
+      "LTU",
+      "RUS",
+      "SVK",
+      "UKR"
+    ],
+    "center": [
+      20,
+      52
+    ]
+  },
+  {
+    "code": "PRT",
+    "name": "Portugal",
+    "iso2": "PT",
+    "flag": "🇵🇹",
+    "continent": "Europe",
+    "aliases": [
+      "Portuguese Republic",
+      "PT",
+      "Portuguesa",
+      "República Portuguesa"
+    ],
+    "neighbors": [
+      "ESP"
+    ],
+    "center": [
+      -8,
+      39.5
+    ]
+  },
+  {
+    "code": "QAT",
+    "name": "Qatar",
+    "iso2": "QA",
+    "flag": "🇶🇦",
+    "continent": "Asia",
+    "aliases": [
+      "State of Qatar",
+      "QA",
+      "Dawlat Qaṭar",
+      "قطر"
+    ],
+    "neighbors": [
+      "SAU"
+    ],
+    "center": [
+      51.25,
+      25.5
+    ]
+  },
+  {
+    "code": "COG",
+    "name": "Republic of the Congo",
+    "iso2": "CG",
+    "flag": "🇨🇬",
+    "continent": "Africa",
+    "aliases": [
+      "CG",
+      "Congo",
+      "Congo-Brazzaville",
+      "République du Congo",
+      "Repubilika ya Kongo",
+      "Republíki ya Kongó",
+      "Congo Brazzaville"
+    ],
+    "neighbors": [
+      "AGO",
+      "CAF",
+      "CMR",
+      "COD",
+      "GAB"
+    ],
+    "center": [
+      15,
+      -1
+    ]
+  },
+  {
+    "code": "ROU",
+    "name": "Romania",
+    "iso2": "RO",
+    "flag": "🇷🇴",
+    "continent": "Europe",
+    "aliases": [
+      "RO",
+      "Rumania",
+      "Roumania",
+      "România"
+    ],
+    "neighbors": [
+      "BGR",
+      "HUN",
+      "MDA",
+      "SRB",
+      "UKR"
+    ],
+    "center": [
+      25,
+      46
+    ]
+  },
+  {
+    "code": "RUS",
+    "name": "Russia",
+    "iso2": "RU",
+    "flag": "🇷🇺",
+    "continent": "Europe",
+    "aliases": [
+      "Russian Federation",
+      "RU",
+      "Российская Федерация",
+      "Россия"
+    ],
+    "neighbors": [
+      "AZE",
+      "BLR",
+      "CHN",
+      "EST",
+      "FIN",
+      "GEO",
+      "KAZ",
+      "LTU",
+      "LVA",
+      "MNG",
+      "NOR",
+      "POL",
+      "PRK",
+      "UKR"
+    ],
+    "center": [
+      100,
+      60
+    ]
+  },
+  {
+    "code": "RWA",
+    "name": "Rwanda",
+    "iso2": "RW",
+    "flag": "🇷🇼",
+    "continent": "Africa",
+    "aliases": [
+      "Republic of Rwanda",
+      "RW",
+      "Repubulika y'u Rwanda",
+      "République du Rwanda"
+    ],
+    "neighbors": [
+      "BDI",
+      "COD",
+      "TZA",
+      "UGA"
+    ],
+    "center": [
+      30,
+      -2
+    ]
+  },
+  {
+    "code": "KNA",
+    "name": "Saint Kitts and Nevis",
+    "iso2": "KN",
+    "flag": "🇰🇳",
+    "continent": "North America",
+    "aliases": [
+      "Federation of Saint Christopher and Nevis",
+      "KN"
+    ],
+    "neighbors": [],
+    "center": [
+      -62.75,
+      17.33333
+    ]
+  },
+  {
+    "code": "LCA",
+    "name": "Saint Lucia",
+    "iso2": "LC",
+    "flag": "🇱🇨",
+    "continent": "North America",
+    "aliases": [
+      "LC"
+    ],
+    "neighbors": [],
+    "center": [
+      -60.96667,
+      13.88333
+    ]
+  },
+  {
+    "code": "VCT",
+    "name": "Saint Vincent and the Grenadines",
+    "iso2": "VC",
+    "flag": "🇻🇨",
+    "continent": "North America",
+    "aliases": [
+      "VC"
+    ],
+    "neighbors": [],
+    "center": [
+      -61.2,
+      13.25
+    ]
+  },
+  {
+    "code": "WSM",
+    "name": "Samoa",
+    "iso2": "WS",
+    "flag": "🇼🇸",
+    "continent": "Oceania",
+    "aliases": [
+      "Independent State of Samoa",
+      "WS",
+      "Malo Saʻoloto Tutoʻatasi o Sāmoa",
+      "Sāmoa"
+    ],
+    "neighbors": [],
+    "center": [
+      -172.33333,
+      -13.58333
+    ]
+  },
+  {
+    "code": "SMR",
+    "name": "San Marino",
+    "iso2": "SM",
+    "flag": "🇸🇲",
+    "continent": "Europe",
+    "aliases": [
+      "Most Serene Republic of San Marino",
+      "SM",
+      "Republic of San Marino",
+      "Repubblica di San Marino"
+    ],
+    "neighbors": [
+      "ITA"
+    ],
+    "center": [
+      12.45944,
+      43.94153
+    ]
+  },
+  {
+    "code": "STP",
+    "name": "São Tomé and Príncipe",
+    "iso2": "ST",
+    "flag": "🇸🇹",
+    "continent": "Africa",
+    "aliases": [
+      "Democratic Republic of São Tomé and Príncipe",
+      "ST",
+      "Sao Tome and Principe",
+      "República Democrática de São Tomé e Príncipe",
+      "São Tomé e Príncipe"
+    ],
+    "neighbors": [],
+    "center": [
+      6.60588,
+      0.23823
+    ]
+  },
+  {
+    "code": "SAU",
+    "name": "Saudi Arabia",
+    "iso2": "SA",
+    "flag": "🇸🇦",
+    "continent": "Asia",
+    "aliases": [
+      "Kingdom of Saudi Arabia",
+      "Saudi",
+      "SA",
+      "Al-Mamlakah al-‘Arabiyyah as-Su‘ūdiyyah",
+      "السعودية"
+    ],
+    "neighbors": [
+      "ARE",
+      "IRQ",
+      "JOR",
+      "KWT",
+      "OMN",
+      "QAT",
+      "YEM"
+    ],
+    "center": [
+      45,
+      25
+    ]
+  },
+  {
+    "code": "SEN",
+    "name": "Senegal",
+    "iso2": "SN",
+    "flag": "🇸🇳",
+    "continent": "Africa",
+    "aliases": [
+      "Republic of Senegal",
+      "SN",
+      "République du Sénégal",
+      "Sénégal"
+    ],
+    "neighbors": [
+      "GIN",
+      "GMB",
+      "GNB",
+      "MLI",
+      "MRT"
+    ],
+    "center": [
+      -14,
+      14
+    ]
+  },
+  {
+    "code": "SRB",
+    "name": "Serbia",
+    "iso2": "RS",
+    "flag": "🇷🇸",
+    "continent": "Europe",
+    "aliases": [
+      "Republic of Serbia",
+      "RS",
+      "Srbija",
+      "Republika Srbija",
+      "Србија",
+      "Република Србија"
+    ],
+    "neighbors": [
+      "BGR",
+      "BIH",
+      "HRV",
+      "HUN",
+      "MKD",
+      "MNE",
+      "ROU",
+      "XKX"
+    ],
+    "center": [
+      21,
+      44
+    ]
+  },
+  {
+    "code": "SYC",
+    "name": "Seychelles",
+    "iso2": "SC",
+    "flag": "🇸🇨",
+    "continent": "Africa",
+    "aliases": [
+      "Republic of Seychelles",
+      "SC",
+      "Repiblik Sesel",
+      "République des Seychelles",
+      "Sesel"
+    ],
+    "neighbors": [],
+    "center": [
+      55.47596,
+      -4.66011
+    ]
+  },
+  {
+    "code": "SLE",
+    "name": "Sierra Leone",
+    "iso2": "SL",
+    "flag": "🇸🇱",
+    "continent": "Africa",
+    "aliases": [
+      "Republic of Sierra Leone",
+      "SL"
+    ],
+    "neighbors": [
+      "GIN",
+      "LBR"
+    ],
+    "center": [
+      -11.5,
+      8.5
+    ]
+  },
+  {
+    "code": "SGP",
+    "name": "Singapore",
+    "iso2": "SG",
+    "flag": "🇸🇬",
+    "continent": "Asia",
+    "aliases": [
+      "Republic of Singapore",
+      "SG",
+      "Singapura",
+      "Republik Singapura",
+      "新加坡共和国",
+      "சிங்கப்பூர்",
+      "新加坡"
+    ],
+    "neighbors": [],
+    "center": [
+      103.8,
+      1.36667
+    ]
+  },
+  {
+    "code": "SVK",
+    "name": "Slovakia",
+    "iso2": "SK",
+    "flag": "🇸🇰",
+    "continent": "Europe",
+    "aliases": [
+      "Slovak Republic",
+      "SK",
+      "Slovenská republika",
+      "Slovensko"
+    ],
+    "neighbors": [
+      "AUT",
+      "CZE",
+      "HUN",
+      "POL",
+      "UKR"
+    ],
+    "center": [
+      19.5,
+      48.66667
+    ]
+  },
+  {
+    "code": "SVN",
+    "name": "Slovenia",
+    "iso2": "SI",
+    "flag": "🇸🇮",
+    "continent": "Europe",
+    "aliases": [
+      "Republic of Slovenia",
+      "SI",
+      "Republika Slovenija",
+      "Slovenija"
+    ],
+    "neighbors": [
+      "AUT",
+      "HRV",
+      "HUN",
+      "ITA"
+    ],
+    "center": [
+      14.81667,
+      46.11667
+    ]
+  },
+  {
+    "code": "SLB",
+    "name": "Solomon Islands",
+    "iso2": "SB",
+    "flag": "🇸🇧",
+    "continent": "Oceania",
+    "aliases": [
+      "SB"
+    ],
+    "neighbors": [],
+    "center": [
+      159,
+      -8
+    ]
+  },
+  {
+    "code": "SOM",
+    "name": "Somalia",
+    "iso2": "SO",
+    "flag": "🇸🇴",
+    "continent": "Africa",
+    "aliases": [
+      "Federal Republic of Somalia",
+      "SO",
+      "aṣ-Ṣūmāl",
+      "Jamhuuriyadda Federaalka Soomaaliya",
+      "Jumhūriyyat aṣ-Ṣūmāl al-Fiderāliyya",
+      "الصومال",
+      "Soomaaliya"
+    ],
+    "neighbors": [
+      "DJI",
+      "ETH",
+      "KEN"
+    ],
+    "center": [
+      49,
+      10
+    ]
+  },
+  {
+    "code": "ZAF",
+    "name": "South Africa",
+    "iso2": "ZA",
+    "flag": "🇿🇦",
+    "continent": "Africa",
+    "aliases": [
+      "Republic of South Africa",
+      "ZA",
+      "RSA",
+      "Suid-Afrika",
+      "Sewula Afrika",
+      "Afrika-Borwa",
+      "Afrika Borwa",
+      "Ningizimu Afrika",
+      "Aforika Borwa",
+      "Afrika Dzonga",
+      "Afurika Tshipembe",
+      "Mzantsi Afrika"
+    ],
+    "neighbors": [
+      "BWA",
+      "LSO",
+      "MOZ",
+      "NAM",
+      "SWZ",
+      "ZWE"
+    ],
+    "center": [
+      24,
+      -29
+    ]
+  },
+  {
+    "code": "KOR",
+    "name": "South Korea",
+    "iso2": "KR",
+    "flag": "🇰🇷",
+    "continent": "Asia",
+    "aliases": [
+      "Republic of Korea",
+      "KR",
+      "Korea, Republic of",
+      "남한",
+      "남조선",
+      "한국",
+      "ROK"
+    ],
+    "neighbors": [
+      "PRK"
+    ],
+    "center": [
+      127.5,
+      37
+    ]
+  },
+  {
+    "code": "SSD",
+    "name": "South Sudan",
+    "iso2": "SS",
+    "flag": "🇸🇸",
+    "continent": "Africa",
+    "aliases": [
+      "Republic of South Sudan",
+      "SS"
+    ],
+    "neighbors": [
+      "CAF",
+      "COD",
+      "ETH",
+      "KEN",
+      "SDN",
+      "UGA"
+    ],
+    "center": [
+      30,
+      7
+    ]
+  },
+  {
+    "code": "ESP",
+    "name": "Spain",
+    "iso2": "ES",
+    "flag": "🇪🇸",
+    "continent": "Europe",
+    "aliases": [
+      "Kingdom of Spain",
+      "ES",
+      "Reino de España",
+      "España"
+    ],
+    "neighbors": [
+      "AND",
+      "FRA",
+      "MAR",
+      "PRT"
+    ],
+    "center": [
+      -4,
+      40
+    ]
+  },
+  {
+    "code": "LKA",
+    "name": "Sri Lanka",
+    "iso2": "LK",
+    "flag": "🇱🇰",
+    "continent": "Asia",
+    "aliases": [
+      "Democratic Socialist Republic of Sri Lanka",
+      "LK",
+      "ilaṅkai",
+      "ශ්‍රී ලංකාව",
+      "இலங்கை"
+    ],
+    "neighbors": [],
+    "center": [
+      81,
+      7
+    ]
+  },
+  {
+    "code": "SDN",
+    "name": "Sudan",
+    "iso2": "SD",
+    "flag": "🇸🇩",
+    "continent": "Africa",
+    "aliases": [
+      "Republic of the Sudan",
+      "SD",
+      "Jumhūrīyat as-Sūdān",
+      "السودان"
+    ],
+    "neighbors": [
+      "CAF",
+      "EGY",
+      "ERI",
+      "ETH",
+      "LBY",
+      "SSD",
+      "TCD"
+    ],
+    "center": [
+      30,
+      15
+    ]
+  },
+  {
+    "code": "SUR",
+    "name": "Suriname",
+    "iso2": "SR",
+    "flag": "🇸🇷",
+    "continent": "South America",
+    "aliases": [
+      "Republic of Suriname",
+      "SR",
+      "Sarnam",
+      "Sranangron",
+      "Republiek Suriname"
+    ],
+    "neighbors": [
+      "BRA",
+      "GUY"
+    ],
+    "center": [
+      -56,
+      4
+    ]
+  },
+  {
+    "code": "SWE",
+    "name": "Sweden",
+    "iso2": "SE",
+    "flag": "🇸🇪",
+    "continent": "Europe",
+    "aliases": [
+      "Kingdom of Sweden",
+      "SE",
+      "Konungariket Sverige",
+      "Sverige"
+    ],
+    "neighbors": [
+      "FIN",
+      "NOR"
+    ],
+    "center": [
+      15,
+      62
+    ]
+  },
+  {
+    "code": "CHE",
+    "name": "Switzerland",
+    "iso2": "CH",
+    "flag": "🇨🇭",
+    "continent": "Europe",
+    "aliases": [
+      "Swiss Confederation",
+      "CH",
+      "Schweiz",
+      "Suisse",
+      "Svizzera",
+      "Svizra"
+    ],
+    "neighbors": [
+      "AUT",
+      "DEU",
+      "FRA",
+      "ITA",
+      "LIE"
+    ],
+    "center": [
+      8,
+      47
+    ]
+  },
+  {
+    "code": "SYR",
+    "name": "Syria",
+    "iso2": "SY",
+    "flag": "🇸🇾",
+    "continent": "Asia",
+    "aliases": [
+      "Syrian Arab Republic",
+      "SY",
+      "Al-Jumhūrīyah Al-ʻArabīyah As-Sūrīyah",
+      "سوريا"
+    ],
+    "neighbors": [
+      "IRQ",
+      "ISR",
+      "JOR",
+      "LBN",
+      "TUR"
+    ],
+    "center": [
+      38,
+      35
+    ]
+  },
+  {
+    "code": "TWN",
+    "name": "Taiwan",
+    "iso2": "TW",
+    "flag": "🇹🇼",
+    "continent": "Asia",
+    "aliases": [
+      "Republic of China (Taiwan)",
+      "TW",
+      "Táiwān",
+      "Republic of China",
+      "中華民國",
+      "Zhōnghuá Mínguó",
+      "Chinese Taipei",
+      "台灣"
+    ],
+    "neighbors": [],
+    "center": [
+      121,
+      23.5
+    ]
+  },
+  {
+    "code": "TJK",
+    "name": "Tajikistan",
+    "iso2": "TJ",
+    "flag": "🇹🇯",
+    "continent": "Asia",
+    "aliases": [
+      "Republic of Tajikistan",
+      "TJ",
+      "Toçikiston",
+      "Ҷумҳурии Тоҷикистон",
+      "Çumhuriyi Toçikiston",
+      "Таджикистан",
+      "Тоҷикистон"
+    ],
+    "neighbors": [
+      "AFG",
+      "CHN",
+      "KGZ",
+      "UZB"
+    ],
+    "center": [
+      71,
+      39
+    ]
+  },
+  {
+    "code": "TZA",
+    "name": "Tanzania",
+    "iso2": "TZ",
+    "flag": "🇹🇿",
+    "continent": "Africa",
+    "aliases": [
+      "United Republic of Tanzania",
+      "TZ",
+      "Tanzania, United Republic of",
+      "Jamhuri ya Muungano wa Tanzania"
+    ],
+    "neighbors": [
+      "BDI",
+      "KEN",
+      "MOZ",
+      "MWI",
+      "RWA",
+      "UGA",
+      "ZMB"
+    ],
+    "center": [
+      35,
+      -6
+    ]
+  },
+  {
+    "code": "THA",
+    "name": "Thailand",
+    "iso2": "TH",
+    "flag": "🇹🇭",
+    "continent": "Asia",
+    "aliases": [
+      "Kingdom of Thailand",
+      "TH",
+      "Prathet",
+      "Thai",
+      "ราชอาณาจักรไทย",
+      "Ratcha Anachak Thai",
+      "ประเทศไทย"
+    ],
+    "neighbors": [
+      "KHM",
+      "LAO",
+      "MMR",
+      "MYS"
+    ],
+    "center": [
+      100,
+      15
+    ]
+  },
+  {
+    "code": "TLS",
+    "name": "Timor-Leste",
+    "iso2": "TL",
+    "flag": "🇹🇱",
+    "continent": "Asia",
+    "aliases": [
+      "Democratic Republic of Timor-Leste",
+      "TL",
+      "East Timor",
+      "Timor",
+      "República Democrática de Timor-Leste",
+      "Repúblika Demokrátika Timór-Leste",
+      "Timór Lorosa'e",
+      "Timor Lorosae",
+      "Timór-Leste"
+    ],
+    "neighbors": [
+      "IDN"
+    ],
+    "center": [
+      125.91667,
+      -8.83333
+    ]
+  },
+  {
+    "code": "TGO",
+    "name": "Togo",
+    "iso2": "TG",
+    "flag": "🇹🇬",
+    "continent": "Africa",
+    "aliases": [
+      "Togolese Republic",
+      "TG",
+      "Togolese",
+      "République Togolaise"
+    ],
+    "neighbors": [
+      "BEN",
+      "BFA",
+      "GHA"
+    ],
+    "center": [
+      1.16667,
+      8
+    ]
+  },
+  {
+    "code": "TON",
+    "name": "Tonga",
+    "iso2": "TO",
+    "flag": "🇹🇴",
+    "continent": "Oceania",
+    "aliases": [
+      "Kingdom of Tonga",
+      "TO"
+    ],
+    "neighbors": [],
+    "center": [
+      -175.21658,
+      -21.16663
+    ]
+  },
+  {
+    "code": "TTO",
+    "name": "Trinidad and Tobago",
+    "iso2": "TT",
+    "flag": "🇹🇹",
+    "continent": "North America",
+    "aliases": [
+      "Republic of Trinidad and Tobago",
+      "TT"
+    ],
+    "neighbors": [],
+    "center": [
+      -61.29304,
+      10.42091
+    ]
+  },
+  {
+    "code": "TUN",
+    "name": "Tunisia",
+    "iso2": "TN",
+    "flag": "🇹🇳",
+    "continent": "Africa",
+    "aliases": [
+      "Tunisian Republic",
+      "TN",
+      "Republic of Tunisia",
+      "al-Jumhūriyyah at-Tūnisiyyah",
+      "تونس"
+    ],
+    "neighbors": [
+      "DZA",
+      "LBY"
+    ],
+    "center": [
+      9,
+      34
+    ]
+  },
+  {
+    "code": "TUR",
+    "name": "Türkiye",
+    "iso2": "TR",
+    "flag": "🇹🇷",
+    "continent": "Asia",
+    "aliases": [
+      "Republic of Türkiye",
+      "TR",
+      "Turkiye",
+      "Republic of Turkey",
+      "Türkiye Cumhuriyeti",
+      "Turkey"
+    ],
+    "neighbors": [
+      "ARM",
+      "AZE",
+      "BGR",
+      "GEO",
+      "GRC",
+      "IRN",
+      "IRQ",
+      "SYR"
+    ],
+    "center": [
+      35,
+      39
+    ]
+  },
+  {
+    "code": "TKM",
+    "name": "Turkmenistan",
+    "iso2": "TM",
+    "flag": "🇹🇲",
+    "continent": "Asia",
+    "aliases": [
+      "TM",
+      "Туркмения",
+      "Türkmenistan"
+    ],
+    "neighbors": [
+      "AFG",
+      "IRN",
+      "KAZ",
+      "UZB"
+    ],
+    "center": [
+      60,
+      40
+    ]
+  },
+  {
+    "code": "TUV",
+    "name": "Tuvalu",
+    "iso2": "TV",
+    "flag": "🇹🇻",
+    "continent": "Oceania",
+    "aliases": [
+      "TV"
+    ],
+    "neighbors": [],
+    "center": [
+      179.20509,
+      -8.502
+    ]
+  },
+  {
+    "code": "UGA",
+    "name": "Uganda",
+    "iso2": "UG",
+    "flag": "🇺🇬",
+    "continent": "Africa",
+    "aliases": [
+      "Republic of Uganda",
+      "UG",
+      "Jamhuri ya Uganda"
+    ],
+    "neighbors": [
+      "COD",
+      "KEN",
+      "RWA",
+      "SSD",
+      "TZA"
+    ],
+    "center": [
+      32,
+      1
+    ]
+  },
+  {
+    "code": "UKR",
+    "name": "Ukraine",
+    "iso2": "UA",
+    "flag": "🇺🇦",
+    "continent": "Europe",
+    "aliases": [
+      "UA",
+      "Ukrayina",
+      "Україна"
+    ],
+    "neighbors": [
+      "BLR",
+      "HUN",
+      "MDA",
+      "POL",
+      "ROU",
+      "RUS",
+      "SVK"
+    ],
+    "center": [
+      32,
+      49
+    ]
+  },
+  {
+    "code": "ARE",
+    "name": "United Arab Emirates",
+    "iso2": "AE",
+    "flag": "🇦🇪",
+    "continent": "Asia",
+    "aliases": [
+      "AE",
+      "UAE",
+      "Emirates",
+      "الإمارات"
+    ],
+    "neighbors": [
+      "OMN",
+      "SAU"
+    ],
+    "center": [
+      54,
+      24
+    ]
+  },
+  {
+    "code": "GBR",
+    "name": "United Kingdom",
+    "iso2": "GB",
+    "flag": "🇬🇧",
+    "continent": "Europe",
+    "aliases": [
+      "United Kingdom of Great Britain and Northern Ireland",
+      "GB",
+      "UK",
+      "Great Britain",
+      "Britain",
+      "U.K."
+    ],
+    "neighbors": [
+      "IRL"
+    ],
+    "center": [
+      -2,
+      54
+    ]
+  },
+  {
+    "code": "USA",
+    "name": "United States",
+    "iso2": "US",
+    "flag": "🇺🇸",
+    "continent": "North America",
+    "aliases": [
+      "United States of America",
+      "US",
+      "USA",
+      "America",
+      "U.S.A."
+    ],
+    "neighbors": [
+      "CAN",
+      "MEX"
+    ],
+    "center": [
+      -97,
+      38
+    ]
+  },
+  {
+    "code": "URY",
+    "name": "Uruguay",
+    "iso2": "UY",
+    "flag": "🇺🇾",
+    "continent": "South America",
+    "aliases": [
+      "Oriental Republic of Uruguay",
+      "UY",
+      "República Oriental del Uruguay"
+    ],
+    "neighbors": [
+      "ARG",
+      "BRA"
+    ],
+    "center": [
+      -56,
+      -33
+    ]
+  },
+  {
+    "code": "UZB",
+    "name": "Uzbekistan",
+    "iso2": "UZ",
+    "flag": "🇺🇿",
+    "continent": "Asia",
+    "aliases": [
+      "Republic of Uzbekistan",
+      "UZ",
+      "O‘zbekiston Respublikasi",
+      "Ўзбекистон Республикаси",
+      "Узбекистан",
+      "O‘zbekiston"
+    ],
+    "neighbors": [
+      "AFG",
+      "KAZ",
+      "KGZ",
+      "TJK",
+      "TKM"
+    ],
+    "center": [
+      64,
+      41
+    ]
+  },
+  {
+    "code": "VUT",
+    "name": "Vanuatu",
+    "iso2": "VU",
+    "flag": "🇻🇺",
+    "continent": "Oceania",
+    "aliases": [
+      "Republic of Vanuatu",
+      "VU",
+      "Ripablik blong Vanuatu",
+      "République de Vanuatu"
+    ],
+    "neighbors": [],
+    "center": [
+      166.84917,
+      -15.22586
+    ]
+  },
+  {
+    "code": "VAT",
+    "name": "Vatican City",
+    "iso2": "VA",
+    "flag": "🇻🇦",
+    "continent": "Europe",
+    "aliases": [
+      "Vatican City State",
+      "VA",
+      "Holy See (Vatican City State)",
+      "Vatican",
+      "Stato della Città del Vaticano",
+      "Vaticano",
+      "Vaticanæ",
+      "Holy See"
+    ],
+    "neighbors": [
+      "ITA"
+    ],
+    "center": [
+      12.43432,
+      41.90209
+    ]
+  },
+  {
+    "code": "VEN",
+    "name": "Venezuela",
+    "iso2": "VE",
+    "flag": "🇻🇪",
+    "continent": "South America",
+    "aliases": [
+      "Bolivarian Republic of Venezuela",
+      "VE",
+      "Venezuela, Bolivarian Republic of",
+      "República Bolivariana de Venezuela"
+    ],
+    "neighbors": [
+      "BRA",
+      "COL",
+      "GUY"
+    ],
+    "center": [
+      -66,
+      8
+    ]
+  },
+  {
+    "code": "VNM",
+    "name": "Vietnam",
+    "iso2": "VN",
+    "flag": "🇻🇳",
+    "continent": "Asia",
+    "aliases": [
+      "Socialist Republic of Vietnam",
+      "VN",
+      "Cộng hòa Xã hội chủ nghĩa Việt Nam",
+      "Viet Nam",
+      "Việt Nam"
+    ],
+    "neighbors": [
+      "CHN",
+      "KHM",
+      "LAO"
+    ],
+    "center": [
+      107.83333,
+      16.16667
+    ]
+  },
+  {
+    "code": "YEM",
+    "name": "Yemen",
+    "iso2": "YE",
+    "flag": "🇾🇪",
+    "continent": "Asia",
+    "aliases": [
+      "Republic of Yemen",
+      "YE",
+      "Yemeni Republic",
+      "al-Jumhūriyyah al-Yamaniyyah",
+      "اليمن"
+    ],
+    "neighbors": [
+      "OMN",
+      "SAU"
+    ],
+    "center": [
+      48,
+      15
+    ]
+  },
+  {
+    "code": "ZMB",
+    "name": "Zambia",
+    "iso2": "ZM",
+    "flag": "🇿🇲",
+    "continent": "Africa",
+    "aliases": [
+      "Republic of Zambia",
+      "ZM"
+    ],
+    "neighbors": [
+      "AGO",
+      "BWA",
+      "COD",
+      "MOZ",
+      "MWI",
+      "NAM",
+      "TZA",
+      "ZWE"
+    ],
+    "center": [
+      30,
+      -15
+    ]
+  },
+  {
+    "code": "ZWE",
+    "name": "Zimbabwe",
+    "iso2": "ZW",
+    "flag": "🇿🇼",
+    "continent": "Africa",
+    "aliases": [
+      "Republic of Zimbabwe",
+      "ZW"
+    ],
+    "neighbors": [
+      "BWA",
+      "MOZ",
+      "ZAF",
+      "ZMB"
+    ],
+    "center": [
+      30,
+      -20
+    ]
+  }
+]

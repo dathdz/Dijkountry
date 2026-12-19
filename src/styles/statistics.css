@@ -1,0 +1,126 @@
+.metrics {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  text-align: center;
+  row-gap: 25px;
+  padding: 33px 16px;
+}
+.metrics div {
+  display: flex;
+  flex-direction: column-reverse;
+  justify-content: flex-end;
+  gap: 5px;
+}
+.metrics div + div {
+  border-left: 1px solid var(--line);
+}
+.metrics dt,
+.stats-note {
+  font-size: 0.91rem;
+  color: var(--muted);
+}
+.metrics dd {
+  font-family: var(--display);
+  font-weight: 800;
+  font-size: 2.1rem;
+  letter-spacing: -0.03em;
+  color: var(--green);
+}
+.stats-note {
+  margin: 14px 0 35px;
+}
+.history h2 {
+  margin-bottom: 25px;
+}
+.history summary {
+  display: grid;
+  align-items: center;
+  grid-template-columns: minmax(0, 1fr) 115px 90px 78px 65px;
+  gap: 12px;
+  cursor: pointer;
+  padding: 20px 0;
+  font-size: 0.92rem;
+  color: var(--copy);
+  font-variant-numeric: tabular-nums;
+}
+.history details {
+  border-top: 1px solid var(--line);
+}
+.history details > div {
+  padding: 15px 20px;
+  background: var(--soft);
+  border-radius: 11px;
+  margin: 0 0 16px;
+}
+.history details p {
+  font-size: 0.84rem;
+  margin-top: 12px;
+}
+.history-pair {
+  color: var(--ink);
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.history-pair:before {
+  content: '›';
+  font-size: 1.4rem;
+  color: var(--green);
+}
+details[open] .history-pair:before {
+  transform: rotate(90deg);
+}
+.outcome {
+  border-radius: 20px;
+  padding: 5px 12px;
+  background: var(--soft);
+  width: max-content;
+  font-weight: 650;
+}
+.outcome.perfect,
+.outcome.completed {
+  background: var(--tint);
+  color: var(--green);
+}
+.empty {
+  display: grid;
+  justify-items: center;
+  gap: 18px;
+  padding: 35px 0;
+  color: var(--green);
+}
+.erase {
+  background: #b82e2e;
+  color: white;
+}
+@media (max-width: 820px) {
+  .metrics {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .metrics div:nth-child(4) {
+    border: 0;
+  }
+  .metrics dd {
+    font-size: 1.5rem;
+  }
+  .metrics dt {
+    font-size: 0.78rem;
+  }
+  .history summary {
+    grid-template-columns: repeat(4, auto);
+    gap: 8px;
+    font-size: 0.8rem;
+  }
+  .history-pair {
+    grid-column: 1/-1;
+    font-size: 0.9rem;
+  }
+  .outcome {
+    padding: 3px 7px;
+  }
+  .stats-page .text-btn {
+    font-size: 0.81rem;
+  }
+}
