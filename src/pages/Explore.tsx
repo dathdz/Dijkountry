@@ -62,6 +62,7 @@ export function Explore({ MapView }: { MapView: ComponentType<MapProps> }) {
                   <div>
                     <CountrySearch
                       label="Next country"
+                      turn={route.length}
                       onSelect={(code) => dispatch({ type: 'step', code })}
                     />
                     {error && (
