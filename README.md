@@ -166,6 +166,14 @@ These tests cover both difficulty modes, automatic and custom exploration, keybo
 
 ## Deployment
 
+### Vercel production
+
+The production site is [dijkountry.vercel.app](https://dijkountry.vercel.app). For automatic deployment, the Vercel project `dijkountry` must be connected to `dathdz/Dijkountry` with `main` as its production branch. The Vercel GitHub App needs access to the private repository.
+
+With that connection enabled, pushing or merging into `main` triggers a build using Node.js 24, `npm ci` and `npm run build`. Vercel serves `dist/` after the build succeeds. [The Git deployment rules](vercel.json) skip automatic deployments on other branches. Check the commit SHA on the project's Deployments page to confirm which revision is live.
+
+### Local preview and other static hosts
+
 ```sh
 npm run build
 npm run preview
