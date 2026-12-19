@@ -98,6 +98,7 @@ export function Play({ MapView }: { MapView: ComponentType<MapProps> }) {
                 <CountrySearch
                   key={game.startedAt}
                   label="Next country"
+                  turn={game.route.length}
                   onSelect={move}
                   requireQuery={hideMap}
                   placeholder="Type a country name…"

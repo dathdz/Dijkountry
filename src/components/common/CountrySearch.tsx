@@ -1,4 +1,4 @@
-import { useId, useRef, useState } from 'react'
+import { useId, useLayoutEffect, useRef, useState } from 'react'
 import { ChevronDown, Search, X } from 'lucide-react'
 import { byCode } from '../../algorithms/graph'
 import { searchCountries } from '../../utils/search'
@@ -12,6 +12,7 @@ interface Props {
   onClear?: () => void
   onFocus?: () => void
   requireQuery?: boolean
+  turn?: number
   placeholder?: string
 }
 
@@ -22,6 +23,7 @@ export function CountrySearch({
   onClear,
   onFocus,
   requireQuery,
+  turn,
   placeholder,
 }: Props) {
   const id = useId()
@@ -29,6 +31,9 @@ export function CountrySearch({
   const [text, setText] = useState('')
   const [index, setIndex] = useState(0)
   const input = useRef<HTMLInputElement>(null)
+  useLayoutEffect(() => {
+    if (turn !== undefined) input.current?.focus({ preventScroll: true })
+  }, [turn])
   const results = searchCountries(text)
   const visible = open && (!requireQuery || !!text.trim())
   function close() {
@@ -39,7 +44,7 @@ export function CountrySearch({
   function select(code: Code) {
     close()
     onSelect(code)
-    input.current?.blur()
+    if (turn === undefined) input.current?.blur()
   }
   function navigate(delta: number) {
     setOpen(true)
@@ -73,7 +78,7 @@ export function CountrySearch({
           placeholder={placeholder ?? 'Search countries…'}
           value={open ? text : value ? byCode[value].name : ''}
           onFocus={() => {
-            setOpen(true)
+            if (turn === undefined) setOpen(true)
             onFocus?.()
           }}
           onClick={() => setOpen(true)}

@@ -1,13 +1,14 @@
 import { test, expect, type Page } from '@playwright/test'
 
-async function pair(page: Page, start: string, destination: string) {
+async function pair(page: Page, start: string, destination: string, mode = 'easy') {
   await page.goto('/#/play')
   await expect(page.getByRole('combobox', { name: 'Next country' })).toBeVisible()
   await page.evaluate(
-    ([start, destination]) => {
+    ([start, destination, mode]) => {
       const key = 'dijkountry.player.v1'
       const value = JSON.parse(localStorage.getItem(key)!)
-      value.games.easy = {
+      value.mode = mode
+      value.games[mode] = {
         start,
         destination,
         route: [start],
@@ -17,7 +18,7 @@ async function pair(page: Page, start: string, destination: string) {
       }
       localStorage.setItem(key, JSON.stringify(value))
     },
-    [start, destination],
+    [start, destination, mode],
   )
   await page.reload()
 }
@@ -48,6 +49,24 @@ async function screenshot(page: Page, name: string) {
   await page.screenshot({ path: 'docs/screenshots/' + name + '.png', animations: 'disabled' })
 }
 
+for (const mode of ['easy', 'hard']) {
+  test(mode + ' accepts consecutive guesses without clicking the input', async ({ page }) => {
+    await pair(page, 'VNM', 'DEU', mode)
+    const input = page.getByRole('combobox', { name: 'Next country' })
+    await expect(input).toBeFocused()
+    await expect(page.getByRole('listbox')).toHaveCount(0)
+    for (const country of ['Japan', 'China', 'Russia']) {
+      await page.keyboard.type(country)
+      await page.keyboard.press('Enter')
+      await expect(input).toHaveValue('')
+      await expect(input).toBeFocused()
+    }
+    await expect(page.getByText('2 moves', { exact: true })).toBeVisible()
+    await page.getByRole('button', { name: 'New Game' }).click()
+    await expect(input).toBeFocused()
+  })
+}
+
 test('home navigation, theme persistence, keyboard and instructions', async ({ page }) => {
   await page.goto('/')
   await expect(page.locator('.globe path').nth(100)).toBeAttached()
@@ -76,6 +95,7 @@ test('plays via map and keyboard, persists progress, shares and clears a perfect
   await expect(page.locator('.tooltip')).toHaveText('China')
   await china.click()
   await expect(page.getByText('1 move', { exact: true })).toBeVisible()
+  await expect(page.getByRole('combobox', { name: 'Next country' })).toBeFocused()
   await choose(page, 'Vietnam')
   await expect(page.getByRole('alert')).toContainText('already')
   await page.getByText('Undo', { exact: true }).click()
